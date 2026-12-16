@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:04:20.739Z",
+ "updated": "2026-12-16T19:01:39.190Z",
  "pick": {
   "id": "sixm-sixm-win",
   "day": "2026-12-16",
@@ -11,8 +11,397 @@
    "4-players-co-op"
   ]
  },
- "testers": 198,
+ "testers": 205,
  "mods": [
+  {
+   "id": "radio-volume-control",
+   "name": "Radio Volume Control",
+   "repo": "SpurgtFuglen/Radio-Volume-Control",
+   "category": "other",
+   "also": [],
+   "listedAt": "2026-12-16T18:43:50.486Z",
+   "createdAt": "2026-12-16T18:43:50.486Z",
+   "likes": 0,
+   "works": [
+    {
+     "build": "larp-amd",
+     "name": "larp-amd",
+     "yes": 1,
+     "n": 1,
+     "dev": true
+    }
+   ],
+   "endorsePoints": 0,
+   "gh": {
+    "fullName": "SpurgtFuglen/Radio-Volume-Control",
+    "description": "Radio volume control for in car radio",
+    "lead": "Turn the car radio up and down without opening a menu.",
+    "stars": 0,
+    "forks": 0,
+    "pushedAt": "2026-12-16T18:42:25Z",
+    "createdAt": "2026-12-16T18:16:03Z",
+    "licence": "MIT",
+    "language": "C++",
+    "topics": [],
+    "homepage": null,
+    "archived": false,
+    "release": {
+     "tag": "v1.0.0",
+     "at": "2026-12-16T18:30:55Z"
+    }
+   },
+   "trending": 0,
+   "today": 0,
+   "stale": false
+  },
+  {
+   "id": "vi-dualsense-audio",
+   "name": "VI DualSense Audio",
+   "repo": "Gooreek/VI-DualSense-Audio",
+   "category": "other",
+   "also": [],
+   "listedAt": "2026-12-16T16:01:54.003Z",
+   "createdAt": "2026-12-16T16:01:54.003Z",
+   "likes": 1,
+   "works": [
+    {
+     "build": "vodka",
+     "name": "vodka",
+     "yes": 1,
+     "n": 1,
+     "dev": true
+    }
+   ],
+   "endorsePoints": 0,
+   "gh": {
+    "fullName": "Gooreek/VI-DualSense-Audio",
+    "description": "DualSense speaker support for GTA VI running on VODKA",
+    "lead": "Selected in-game audio, through your controller speaker.",
+    "stars": 0,
+    "forks": 0,
+    "pushedAt": "2026-12-16T16:00:05Z",
+    "createdAt": "2026-12-16T15:45:38Z",
+    "licence": "GPL-3.0",
+    "language": "C",
+    "topics": [],
+    "homepage": null,
+    "archived": false,
+    "release": {
+     "tag": "Release",
+     "at": "2026-12-16T15:57:57Z"
+    }
+   },
+   "trending": 0,
+   "today": 0,
+   "stale": false
+  },
+  {
+   "id": "vice-restoration",
+   "name": "Vice Restoration",
+   "repo": "HailLucifer666/Vice-Restoration",
+   "category": "menus",
+   "also": [],
+   "listedAt": "2026-12-16T15:56:02.620Z",
+   "createdAt": "2026-12-16T15:56:02.620Z",
+   "likes": 1,
+   "works": [
+    {
+     "build": "larpcity",
+     "name": "larpcity",
+     "yes": 1,
+     "n": 1,
+     "dev": true
+    },
+    {
+     "build": "vodka",
+     "name": "vodka",
+     "yes": 1,
+     "n": 1,
+     "dev": true
+    }
+   ],
+   "endorsePoints": 0,
+   "gh": {
+    "fullName": "HailLucifer666/Vice-Restoration",
+    "description": "Vice Restoration — classic GTA sandbox rules for GTA VI 1.0.2.1. Native F4-menu addon for Vodka / Larp: instant car theft, wanted + Pay 'n' Spray, garages, 12-model car shop with delivery & insurance, Blackjack, stocks, Mod Wallet + Vice Neon theme.",
+    "lead": "Classic GTA sandbox rules for GTA VI. An F4 addon mod for GTA VI (Xbox Series build 1.0.2.1) on PC via Larp or Vodka : instant car theft, classic wanted + Pay 'n' Spray, garages you own, a 12-model car shop with mechanic delivery and insurance, Blackjack,…",
+    "stars": 2,
+    "forks": 0,
+    "pushedAt": "2026-12-16T15:43:32Z",
+    "createdAt": "2026-11-26T14:28:22Z",
+    "licence": "GPL-3.0",
+    "language": "C++",
+    "topics": [
+     "gta-6",
+     "gta-vi",
+     "gta6",
+     "larp",
+     "mod-menu",
+     "modding"
+    ],
+    "homepage": null,
+    "archived": false,
+    "release": {
+     "tag": "v1.0.0",
+     "at": "2026-12-16T13:35:02Z"
+    }
+   },
+   "trending": 0,
+   "today": 0,
+   "stale": false
+  },
+  {
+   "id": "vi-trainer",
+   "name": "VI Trainer",
+   "repo": "IkBrian/VI-Trainer",
+   "category": "menus",
+   "also": [],
+   "listedAt": "2026-12-16T14:13:17.269Z",
+   "createdAt": "2026-12-16T14:13:17.269Z",
+   "likes": 1,
+   "works": [
+    {
+     "build": "vodka",
+     "name": "vodka",
+     "yes": 1,
+     "n": 1,
+     "dev": true
+    }
+   ],
+   "endorsePoints": 0,
+   "gh": {
+    "fullName": "IkBrian/VI-Trainer",
+    "description": "Free, open-source single-player trainer for GTA VI: god mode, noclip, vehicle spawner, gravity gun, weapons, money, teleports and more.",
+    "lead": "A free, open-source single-player trainer for GTA VI.",
+    "stars": 1,
+    "forks": 0,
+    "pushedAt": "2026-12-16T14:12:33Z",
+    "createdAt": "2026-12-16T14:01:05Z",
+    "licence": "MIT",
+    "language": "C++",
+    "topics": [
+     "cpp",
+     "game-modding",
+     "gta-vi",
+     "gta6",
+     "imgui",
+     "mod-menu"
+    ],
+    "homepage": null,
+    "archived": false,
+    "release": {
+     "tag": "v1.0.0",
+     "at": "2026-12-16T14:01:23Z"
+    }
+   },
+   "trending": 0,
+   "today": 0,
+   "stale": false
+  },
+  {
+   "id": "lucia-morph",
+   "name": "Lucia Morph",
+   "repo": "ssyst3mfr/lucia-morph",
+   "category": "fun",
+   "also": [],
+   "listedAt": "2026-12-16T12:49:22.803Z",
+   "createdAt": "2026-12-16T12:49:22.803Z",
+   "likes": 1,
+   "works": [
+    {
+     "build": "vodka",
+     "name": "vodka",
+     "yes": 1,
+     "n": 1,
+     "dev": true
+    }
+   ],
+   "endorsePoints": 0,
+   "gh": {
+    "fullName": "ssyst3mfr/lucia-morph",
+    "description": "GTA VI story mode mod for ViceHook. Keep Lucia's face, browse 707 NPC entries, preview outfits in 3D and resume your last look. English UI, AZERTY and QWERTY support.",
+    "lead": "Keep Lucia’s face while you try on NPC outfits and body shapes in GTA VI story mode. Browse 707 catalogue entries in six groups, rotate a 3D preview, and choose between Lucia’s skin and the model’s own skin. Your last confirmed choice returns the next time…",
+    "stars": 1,
+    "forks": 0,
+    "pushedAt": "2026-12-16T12:48:44Z",
+    "createdAt": "2026-12-16T11:50:43Z",
+    "licence": "MIT",
+    "language": "C++",
+    "topics": [
+     "cpp",
+     "gta-vi",
+     "gta6",
+     "modding",
+     "vicehook"
+    ],
+    "homepage": null,
+    "archived": false,
+    "release": {
+     "tag": "v0.8.1",
+     "at": "2026-12-16T11:58:10Z"
+    }
+   },
+   "trending": 0,
+   "today": 0,
+   "stale": false
+  },
+  {
+   "id": "vise-tobii",
+   "name": "VISE Tobii",
+   "repo": "dedmuus/VISE-Tobii",
+   "category": "other",
+   "also": [],
+   "listedAt": "2026-12-16T11:40:35.584Z",
+   "createdAt": "2026-12-16T11:40:35.584Z",
+   "likes": 0,
+   "works": [
+    {
+     "build": "cnf",
+     "name": "LarpCity",
+     "yes": 1,
+     "n": 1
+    },
+    {
+     "build": "vodka",
+     "name": "vodka",
+     "yes": 1,
+     "n": 1,
+     "dev": true
+    }
+   ],
+   "endorsePoints": 0,
+   "gh": {
+    "fullName": "dedmuus/VISE-Tobii",
+    "description": "Tobii head and eye tracking for first-person mode in VISE. Look around naturally, Star Citizen style.",
+    "lead": "⬇️ Download · 📦 Install · ⚙️ Settings · 🛠️ Problems",
+    "stars": 0,
+    "forks": 0,
+    "pushedAt": "2026-12-16T17:04:02Z",
+    "createdAt": "2026-12-16T09:44:08Z",
+    "licence": "GPL-3.0",
+    "language": "C++",
+    "topics": [],
+    "homepage": null,
+    "archived": false,
+    "release": {
+     "tag": "v0.4.0",
+     "at": "2026-12-16T17:04:02Z"
+    }
+   },
+   "trending": 0,
+   "today": 0,
+   "stale": false
+  },
+  {
+   "id": "doloresgotchi-ifruit-store-app",
+   "name": "Doloresgotchi - iFruit Store App",
+   "repo": "KingofKFCJamal/Doloresgotchi-GTA-6-iFruit-App-for-iFruitStore",
+   "category": "fun",
+   "also": [],
+   "listedAt": "2026-12-16T09:43:09.534Z",
+   "createdAt": "2026-12-16T09:41:34.896Z",
+   "likes": 0,
+   "works": [
+    {
+     "build": "vodka-rdna",
+     "name": "vodka-rdna",
+     "yes": 1,
+     "n": 1,
+     "dev": true
+    }
+   ],
+   "endorsePoints": 0,
+   "gh": {
+    "fullName": "KingofKFCJamal/Doloresgotchi-GTA-6-iFruit-App-for-iFruitStore",
+    "description": "",
+    "lead": "An original virtual snake pet for the GTA VI story-mode phone on Windows with VODKA.",
+    "stars": 0,
+    "forks": 0,
+    "pushedAt": "2026-12-16T09:43:02Z",
+    "createdAt": "2026-12-16T09:20:34Z",
+    "licence": "No licence",
+    "language": "Rust",
+    "topics": [],
+    "homepage": null,
+    "archived": false,
+    "release": {
+     "tag": "1.0.3",
+     "at": "2026-12-16T09:25:32Z"
+    }
+   },
+   "trending": 0,
+   "today": 0,
+   "stale": false
+  },
+  {
+   "id": "mktrainervi",
+   "name": "MKTrainerVI",
+   "repo": "mikakod/MKTrainerVI",
+   "category": "menus",
+   "also": [],
+   "listedAt": "2026-12-16T08:08:22.014Z",
+   "createdAt": "2026-12-16T08:07:20.160Z",
+   "likes": 0,
+   "works": [
+    {
+     "build": "bandaid",
+     "name": "bandaid",
+     "yes": 1,
+     "n": 1,
+     "dev": true
+    },
+    {
+     "build": "cnf",
+     "name": "LarpCity",
+     "yes": 1,
+     "n": 1,
+     "dev": true
+    },
+    {
+     "build": "gimmzy",
+     "name": "Gimmzy",
+     "yes": 1,
+     "n": 1,
+     "dev": true
+    },
+    {
+     "build": "larp",
+     "name": "Smoothlarp",
+     "yes": 1,
+     "n": 1,
+     "dev": true
+    },
+    {
+     "build": "vodka",
+     "name": "vodka",
+     "yes": 1,
+     "n": 1,
+     "dev": true
+    }
+   ],
+   "endorsePoints": 0,
+   "gh": {
+    "fullName": "mikakod/MKTrainerVI",
+    "description": "In-game Rust trainer & script-thread mod menu for Larp, VIctory, Vodka, and Darner — glassmorphic UI with 7 themes, 11 languages, native gamepad/HID support, customizable ESP, vehicles, NPC inspector, teleports, radio control, and modifier hotkeys.",
+    "lead": "A sleek, single-DLL in-game trainer &amp; mod menu for Larp, VIctory, Vodka, and Darner.",
+    "stars": 10,
+    "forks": 1,
+    "pushedAt": "2026-12-16T08:46:41Z",
+    "createdAt": "2026-12-11T16:10:35Z",
+    "licence": "GPL-3.0",
+    "language": "Rust",
+    "topics": [],
+    "homepage": null,
+    "archived": false,
+    "release": {
+     "tag": "v0.1.1",
+     "at": "2026-12-15T22:29:05Z"
+    }
+   },
+   "trending": 0,
+   "today": 0,
+   "stale": false
+  },
   {
    "id": "radio-wheel",
    "name": "Radio Wheel",
@@ -131,9 +520,9 @@
     "fullName": "Dev-gu/Riptide",
     "description": "All-in-one GTA VI story-mode mod menu for LARP and darner: Builder Mode, spawner live previews, Superhuman, teleports, ESP and hitboxes, world effects.",
     "lead": "An all-in-one story-mode mod menu for GTA VI Xbox Series build 1.0.2.1 runs on VODKA , LARP (LarpCity) and darner a ViceHook plugin",
-    "stars": 6,
+    "stars": 7,
     "forks": 0,
-    "pushedAt": "2026-12-16T05:44:04Z",
+    "pushedAt": "2026-12-16T17:52:31Z",
     "createdAt": "2026-12-09T06:03:07Z",
     "licence": "MIT",
     "language": "C++",
@@ -148,8 +537,8 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "v1.8.0",
-     "at": "2026-12-16T03:02:22Z"
+     "tag": "v1.10.0",
+     "at": "2026-12-16T17:46:40Z"
     }
    },
    "trending": 0,
@@ -164,7 +553,7 @@
    "also": [],
    "listedAt": "2026-12-16T06:04:06.867Z",
    "createdAt": "2026-12-16T05:07:16.479Z",
-   "likes": 11,
+   "likes": 12,
    "works": [
     {
      "build": "clancy-larp",
@@ -279,7 +668,7 @@
     "fullName": "Kronik19/radio-subs",
     "description": "Subtítulos para la radio de GTA VI en VODKA (mod .asi, beta) / GTA VI radio subtitles for VODKA",
     "lead": "Público: jugadores y desarrolladores (ES + EN).",
-    "stars": 1,
+    "stars": 3,
     "forks": 0,
     "pushedAt": "2026-12-16T04:47:44Z",
     "createdAt": "2026-12-16T03:41:04Z",
@@ -302,7 +691,7 @@
    "also": [],
    "listedAt": "2026-12-16T04:00:59.759Z",
    "createdAt": "2026-12-16T04:00:59.759Z",
-   "likes": 1,
+   "likes": 2,
    "works": [
     {
      "build": "cnf",
@@ -331,7 +720,7 @@
     "fullName": "hamzahadu/SafeExit",
     "description": "Alt+F4 save protection and clean exit menu mod for VODKA (portwatch-verify-xlmnywffkr2j)",
     "lead": "Alt+F4 Save Protection Mod for VODKA Never lose progress from an accidental Alt+F4 or window close again.",
-    "stars": 3,
+    "stars": 4,
     "forks": 0,
     "pushedAt": "2026-12-16T04:00:08Z",
     "createdAt": "2026-12-16T02:59:41Z",
@@ -406,7 +795,7 @@
     "fullName": "Mimiasfff/Mimis-police-overhall",
     "description": "mod for claude theft auto 6",
     "lead": "GTA VI 1.0.2.1 offline story mode on Windows x64. Requires VISE 0.6.0 with the overlay and Luau enabled.",
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "pushedAt": "2026-12-16T03:42:41Z",
     "createdAt": "2026-12-15T21:04:11Z",
@@ -432,18 +821,24 @@
    "also": [],
    "listedAt": "2026-12-16T02:19:59.028Z",
    "createdAt": "2026-12-16T02:19:11.440Z",
-   "likes": 1,
+   "likes": 2,
    "works": [
-    {
-     "build": "clancy-larp",
-     "name": "clancy-larp",
-     "yes": 1,
-     "n": 1,
-     "dev": true
-    },
     {
      "build": "vodka",
      "name": "vodka",
+     "yes": 2,
+     "n": 2,
+     "dev": true
+    },
+    {
+     "build": "vodka-rdna",
+     "name": "vodka-rdna",
+     "yes": 1,
+     "n": 1
+    },
+    {
+     "build": "clancy-larp",
+     "name": "clancy-larp",
      "yes": 1,
      "n": 1,
      "dev": true
@@ -454,7 +849,7 @@
     "fullName": "Nagatito/bsvi",
     "description": "",
     "lead": "Customize the in-game phone with your own wallpapers and ringtones.",
-    "stars": 1,
+    "stars": 3,
     "forks": 0,
     "pushedAt": "2026-12-16T04:11:56Z",
     "createdAt": "2026-12-16T00:43:59Z",
@@ -480,7 +875,7 @@
    "also": [],
    "listedAt": "2026-12-16T00:43:57.285Z",
    "createdAt": "2026-12-16T00:42:52.239Z",
-   "likes": 1,
+   "likes": 2,
    "works": [
     {
      "build": "cnf",
@@ -515,10 +910,10 @@
    "gh": {
     "fullName": "Geovannisz/leonida-exchange",
     "description": "A story mode stock and crypto market on the GTA VI phone. Windows releases and player guide.",
-    "lead": "Leonida Exchange A working stock and crypto market on your GTA VI story mode phone. Download the Windows installer · Install · First trade · All 106 assets",
-    "stars": 6,
+    "lead": "Leonida Exchange Trade 106 fictional assets from your phone in GTA VI Story Mode. Download for Windows x64 · What's new in 1.1.0 · Install · Controls · Asset directory",
+    "stars": 8,
     "forks": 0,
-    "pushedAt": "2026-12-16T00:43:49Z",
+    "pushedAt": "2026-12-16T07:57:07Z",
     "createdAt": "2026-12-15T02:59:43Z",
     "licence": "MIT",
     "language": "Batchfile",
@@ -526,8 +921,8 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "v1.0.3",
-     "at": "2026-12-15T20:33:32Z"
+     "tag": "v1.1.0",
+     "at": "2026-12-16T07:57:08Z"
     }
    },
    "trending": 0,
@@ -547,8 +942,8 @@
     {
      "build": "vodka",
      "name": "vodka",
-     "yes": 1,
-     "n": 1,
+     "yes": 2,
+     "n": 2,
      "dev": true
     }
    ],
@@ -557,7 +952,7 @@
     "fullName": "lethaltoast/FruitBowl",
     "description": "FruitBowl (Vodka port of FruitBasket) + iFruit IRL Phone Companion for GTA VI",
     "lead": "FruitBowl v1.1.0 is a Vodka port of FruitBasket for GTA VI (Xbox Series S 1.0.2.1), bundled with iFruit Companion — letting you mirror and control Jason & Lucia's in-game 3D iFruit phone 1:1 from your real smartphone over Local Wi-Fi or Tailscale!",
-    "stars": 2,
+    "stars": 4,
     "forks": 0,
     "pushedAt": "2026-12-15T21:07:20Z",
     "createdAt": "2026-12-15T19:28:24Z",
@@ -639,10 +1034,10 @@
    "gh": {
     "fullName": "vicdum/gta-6-turkce-yama",
     "description": "GTA 6 Türkçe Yama (%100 Tamamlandı) — Grand Theft Auto VI ücretsiz, açık kaynaklı, sansürsüz Türkçe altyazı ve menü yaması · 448.961 benzersiz çeviri (VODKA, LARP, CNF-Larp, VIctory, ViceHook uyumlu, RPF/EXE bozmadan)",
-    "lead": "Grand Theft Auto VI (GTA 6 / GTA VI) için ücretsiz, %100 açık kaynaklı, kapalı .exe kurulum sihirbazı olmadan, orijinal .rpf ve .exe dosyalarına hiç dokunmadan çalışan, sansürsüz ve yüksek hızlı Türkçe Yama (Menü, Arayüz ve Altyazı) projesi.",
-    "stars": 4,
+    "lead": "Grand Theft Auto VI (GTA 6 / GTA VI) için açık kaynaklı, ücretsiz ve sansürsüz Türkçe yama. Kurulum sihirbazı (.exe) çalıştırmaz, oyunun .rpf arşivlerini veya çalıştırılabilir dosyalarını değiştirmez. Tüm menüler, ayar açıklamaları, arayüz metinleri, hikaye…",
+    "stars": 6,
     "forks": 0,
-    "pushedAt": "2026-12-15T22:59:32Z",
+    "pushedAt": "2026-12-16T17:58:19Z",
     "createdAt": "2026-12-15T11:09:39Z",
     "licence": "MIT",
     "language": "Rust",
@@ -657,8 +1052,8 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "v1.0.2",
-     "at": "2026-12-15T22:59:33Z"
+     "tag": "v1.0.4",
+     "at": "2026-12-16T17:58:20Z"
     }
    },
    "trending": 0,
@@ -690,7 +1085,7 @@
     "lead": "An easy-install story-mode menu for GTA VI (Xbox Series build 1.0.2.1) on Vodka. Offline only.",
     "stars": 1,
     "forks": 0,
-    "pushedAt": "2026-12-15T20:35:49Z",
+    "pushedAt": "2026-12-16T12:01:33Z",
     "createdAt": "2026-12-15T16:54:09Z",
     "licence": "MIT",
     "language": "C++",
@@ -705,8 +1100,8 @@
     "homepage": "https://kerosene.gg",
     "archived": false,
     "release": {
-     "tag": "v0.12.1-alpha",
-     "at": "2026-12-15T19:47:43Z"
+     "tag": "v0.13.0-alpha",
+     "at": "2026-12-16T11:55:36Z"
     }
    },
    "trending": 0,
@@ -780,24 +1175,8 @@
     }
    ],
    "endorsePoints": 0,
-   "gh": {
-    "fullName": "2014338746-art/minepunk-vi",
-    "description": "MINEPUNK VI v0.1.0 - real Minecraft Java 26.3 passthrough into GTA VI (VODKA 0.7.5 + VISE 0.6.0). Minepunk-level prototype. portwatch-verify-qldmyg9c9dyi",
-    "lead": "MINEPUNK VI v0.1.0 是一个 Minepunk 级原型（不是 GtaCraft 级完整移植），把两件真东西接在一起：",
-    "stars": 2,
-    "forks": 0,
-    "pushedAt": "2026-12-15T17:59:59Z",
-    "createdAt": "2026-12-15T16:55:55Z",
-    "licence": "Custom licence",
-    "language": "Java",
-    "topics": [],
-    "homepage": null,
-    "archived": false,
-    "release": {
-     "tag": "v0.1.0",
-     "at": "2026-12-15T16:56:29Z"
-    }
-   },
+   "gh": null,
+   "hidden": "gone",
    "trending": 0,
    "today": 0,
    "stale": false
@@ -920,7 +1299,7 @@
    "also": [],
    "listedAt": "2026-12-15T15:34:02.658Z",
    "createdAt": "2026-12-15T15:34:02.658Z",
-   "likes": 0,
+   "likes": 1,
    "works": [
     {
      "build": "cnf",
@@ -942,8 +1321,8 @@
     "fullName": "Matotoru/LootGoblinTracker",
     "description": "100% Auto-Tracker & HiDPI Second-Screen Interactive Map for VODKA & LARPCity",
     "lead": "LootGoblin Tracker is a companion map and completion checklist for GTA VI story mode on Windows. It works with VODKA and LARPCity. Follow your character across Leonida, see what you missed in a neighborhood and send the next stop to the in-game GPS. You can…",
-    "stars": 19,
-    "forks": 2,
+    "stars": 21,
+    "forks": 3,
     "pushedAt": "2026-12-16T04:09:35Z",
     "createdAt": "2026-12-12T08:58:57Z",
     "licence": "No licence",
@@ -962,7 +1341,7 @@
   },
   {
    "id": "wheel-bridge-0-3-0-beta-racing-wheel-sup",
-   "name": "Wheel Bridge 0.3.0-beta - Racing Wheel Support (Force Feedba",
+   "name": "Wheel Bridge 0.4.0-beta – Racing wheel support",
    "repo": "maruyamajin/wheel-bridge",
    "category": "fun",
    "also": [],
@@ -981,11 +1360,11 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "maruyamajin/wheel-bridge",
-    "description": "Racing wheel bridge for VODKA + ViceHook: steering & pedals as a virtual gamepad, force feedback, sequential manual gearbox with clutch, in-game settings menu. Alpha.",
-    "lead": "Wheel Bridge is an experimental input bridge for racing wheels and pedals. It connects DirectInput hardware to a game running through the VODKA runtime and the ViceHook plugin loader, and adds force feedback and an optional manual gearbox with clutch.",
+    "description": "Play GTA VI with a real racing wheel: force feedback, manual gearbox with clutch and H-shifter, 7 driving feel presets, speedometer and telemetry, all set up from an in-game menu. A ViceHook plugin for VODKA.",
+    "lead": "Play GTA VI with a real racing wheel, pedals and shifter.",
     "stars": 3,
     "forks": 0,
-    "pushedAt": "2026-12-16T06:55:15Z",
+    "pushedAt": "2026-12-16T16:46:37Z",
     "createdAt": "2026-12-13T22:31:14Z",
     "licence": "GPL-3.0",
     "language": "C++",
@@ -993,8 +1372,8 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "v0.1.0-alpha",
-     "at": "2026-12-14T05:27:37Z"
+     "tag": "v0.6.0",
+     "at": "2026-12-16T16:41:30Z"
     }
    },
    "trending": 0,
@@ -1243,33 +1622,10 @@
     }
    ],
    "endorsePoints": 0,
-   "gh": {
-    "fullName": "2014338746-art/vodka-voice-navigation",
-    "description": "VODKA Voice Navigation · 语音导航 — 多语言语音导航 mod for GTA VI on VODKA (VISE Luau): 自动识别游戏语言（14 种语音），播报 前方300/100米 左转/右转/靠左/靠右/掉头、到达、重规划",
-    "lead": "VODKA Voice Navigation / 语音导航 — 中文/多语言语音导航 mod（高德风格）。",
-    "stars": 3,
-    "forks": 0,
-    "pushedAt": "2026-12-15T15:25:45Z",
-    "createdAt": "2026-12-15T09:28:52Z",
-    "licence": "Custom licence",
-    "language": "Luau",
-    "topics": [
-     "chinese",
-     "game-mod",
-     "gta6",
-     "luau",
-     "multilingual",
-     "text-to-speech"
-    ],
-    "homepage": null,
-    "archived": false,
-    "release": {
-     "tag": "v1.3.4",
-     "at": "2026-12-15T15:25:45Z"
-    }
-   },
-   "trending": 3,
-   "today": 3,
+   "gh": null,
+   "hidden": "gone",
+   "trending": 0,
+   "today": 0,
    "stale": false
   },
   {
@@ -1295,7 +1651,7 @@
     "fullName": "ScymicX/iFruit-Store",
     "description": "Native iFruit phone apps, local Store and SDK for Grand Theft Auto VI on Windows with VODKA.",
     "lead": "Add your own apps to the in-game phone in Grand Theft Auto VI on Windows. One DLL adds iFruit Store for local apps and Now Playing for music controls on the home screen.",
-    "stars": 3,
+    "stars": 4,
     "forks": 0,
     "pushedAt": "2026-12-16T06:14:41Z",
     "createdAt": "2026-12-13T20:10:13Z",
@@ -1309,8 +1665,8 @@
      "at": "2026-12-13T20:19:15Z"
     }
    },
-   "trending": 2,
-   "today": 2,
+   "trending": 3,
+   "today": 3,
    "stale": false
   },
   {
@@ -1336,7 +1692,7 @@
     "fullName": "rubidadium/show-me-the-logos",
     "description": "GTA VI mod that changes district logos to always appear.",
     "lead": "Show Me The Logos is a plugin/script for Grand Theft Auto VI that changes the behavior of district logos to appear every time a district is entered rather than only the first time.",
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "pushedAt": "2026-12-15T14:28:20Z",
     "createdAt": "2026-12-15T03:58:17Z",
@@ -1350,8 +1706,8 @@
      "at": "2026-12-15T04:24:38Z"
     }
    },
-   "trending": 1,
-   "today": 1,
+   "trending": 2,
+   "today": 2,
    "stale": false
   },
   {
@@ -1470,7 +1826,7 @@
    "also": [],
    "listedAt": "2026-12-15T02:24:24.589Z",
    "createdAt": "2026-12-15T02:24:24.589Z",
-   "likes": 0,
+   "likes": 1,
    "works": [
     {
      "build": "vodka",
@@ -1492,7 +1848,7 @@
     "fullName": "Alexr03/x3Vice",
     "description": "x3Vice: an open-source in-game mod menu and trainer. One DLL and one folder, dropped into a mods folder.",
     "lead": "A DirectX 12 in-game mod menu and trainer: one DLL and one folder, dropped into a mods folder. Open source, MIT.",
-    "stars": 3,
+    "stars": 4,
     "forks": 0,
     "pushedAt": "2026-12-15T02:23:00Z",
     "createdAt": "2026-12-07T01:29:58Z",
@@ -1506,8 +1862,8 @@
      "at": "2026-12-12T22:51:44Z"
     }
    },
-   "trending": 1,
-   "today": 1,
+   "trending": 2,
+   "today": 2,
    "stale": false
   },
   {
@@ -1546,7 +1902,7 @@
     "fullName": "Alexr03/x3GPS",
     "description": "Better GPS navigation for GTA VI",
     "lead": "x3GPS makes the map's GPS take a sensible way to your waypoint, and lets you set the minimap's zoom. It is one DLL with its own in-game menu: no script extender, nothing else to install.",
-    "stars": 12,
+    "stars": 14,
     "forks": 1,
     "pushedAt": "2026-12-15T18:35:18Z",
     "createdAt": "2026-12-09T02:03:17Z",
@@ -1560,8 +1916,8 @@
      "at": "2026-12-15T18:35:19Z"
     }
    },
-   "trending": 4,
-   "today": 4,
+   "trending": 6,
+   "today": 6,
    "stale": false
   },
   {
@@ -1662,7 +2018,7 @@
     "fullName": "ItsMK1/florinida-fr",
     "description": "Florinida FR — a single-player police patrol mod for LARP. Public playtest, Windows installer and bug reports.",
     "lead": "Patrol Key Lento in GTA VI single-player. Take dispatch calls, stop drivers, call backup, transport prisoners and follow your cases through the court docket.",
-    "stars": 7,
+    "stars": 8,
     "forks": 3,
     "pushedAt": "2026-12-15T17:36:50Z",
     "createdAt": "2026-12-11T23:39:59Z",
@@ -1676,8 +2032,8 @@
      "at": "2026-12-15T17:37:10Z"
     }
    },
-   "trending": 2,
-   "today": 2,
+   "trending": 3,
+   "today": 3,
    "stale": false
   },
   {
@@ -1693,8 +2049,8 @@
     {
      "build": "vodka",
      "name": "vodka",
-     "yes": 1,
-     "n": 1,
+     "yes": 2,
+     "n": 2,
      "dev": true
     }
    ],
@@ -1743,10 +2099,10 @@
    "gh": {
     "fullName": "dimouch-design/Leonida-Map-Tracker",
     "description": "Mod de carte (VODKA/ViceHook) : objets à collectionner sur la grande carte et la mini-carte du jeu, avec ses propres repères, et coche automatique de ce que vous ramassez. Édition française dérivée de LeonidaInteractiveMap.",
-    "lead": "Version 1.13 · build du jeu 1794606036 · VODKA + ViceHook 0.10.0 · par Dimouch-Mod Français · English · Journal des versions",
-    "stars": 10,
-    "forks": 0,
-    "pushedAt": "2026-12-15T21:54:12Z",
+    "lead": "Version 1.18 · build du jeu 1794606036 · VODKA + ViceHook 0.10.0 · par Dimouch-Mod Français · English · Journal des versions",
+    "stars": 11,
+    "forks": 2,
+    "pushedAt": "2026-12-16T18:35:13Z",
     "createdAt": "2026-12-14T12:37:05Z",
     "licence": "MIT",
     "language": "C++",
@@ -1760,12 +2116,12 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "v1.13",
-     "at": "2026-12-15T20:21:27Z"
+     "tag": "v1.18",
+     "at": "2026-12-16T18:35:14Z"
     }
    },
-   "trending": 5,
-   "today": 5,
+   "trending": 6,
+   "today": 6,
    "stale": false
   },
   {
@@ -1824,7 +2180,7 @@
     "fullName": "v3ry/taxi-leonida",
     "description": "Story-mode taxi missions for GTA VI, powered by VISE",
     "lead": "A story-mode taxi career for GTA VI, built with VISE. Pick up NPC passengers, drive them to curbside stops, earn in-game cash, and unlock harder fares as you build a streak.",
-    "stars": 5,
+    "stars": 6,
     "forks": 0,
     "pushedAt": "2026-12-15T15:53:01Z",
     "createdAt": "2026-12-14T16:41:23Z",
@@ -1838,8 +2194,8 @@
      "at": "2026-12-15T15:33:51Z"
     }
    },
-   "trending": 1,
-   "today": 1,
+   "trending": 2,
+   "today": 2,
    "stale": false
   },
   {
@@ -1865,7 +2221,7 @@
     "fullName": "KingofKFCJamal/Fight-Club-GTA6",
     "description": "Fight Club mod for GTA 6",
     "lead": "Must have ViceHook & VISE installed Fight Club mod for GTA 6",
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "pushedAt": "2026-12-14T17:05:44Z",
     "createdAt": "2026-12-14T16:34:05Z",
@@ -1879,8 +2235,8 @@
      "at": "2026-12-14T16:39:18Z"
     }
    },
-   "trending": 1,
-   "today": 1,
+   "trending": 2,
+   "today": 2,
    "stale": false
   },
   {
@@ -1913,7 +2269,7 @@
     "fullName": "schr5500/npc-clothing-filter",
     "description": "Customize NPC clothing throughout the game with configurable filters for men and women, while preserving the game's original outfit selection, character identities and variety.",
     "lead": "Customize NPC clothing throughout the game with configurable filters for men and women, while preserving the game's original outfit selection, character identities and variety.",
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "pushedAt": "2026-12-14T17:17:42Z",
     "createdAt": "2026-12-14T16:25:40Z",
@@ -1924,8 +2280,8 @@
     "archived": false,
     "release": null
    },
-   "trending": 0,
-   "today": 0,
+   "trending": 1,
+   "today": 1,
    "stale": false
   },
   {
@@ -1981,9 +2337,9 @@
     "fullName": "ssyst3mfr/leonida-voices",
     "description": "Talk to any NPC in GTA VI with your voice: they answer with their own accent and really act. AI NPC voice-chat mod (Gemini / Groq, local voices).",
     "lead": "⚠️ Leonida Voices does not encourage piracy. Do not download or share pirated copies of GTA VI: buy your own copy of the game legally and play the mod with it.",
-    "stars": 6,
+    "stars": 7,
     "forks": 1,
-    "pushedAt": "2026-12-15T15:57:31Z",
+    "pushedAt": "2026-12-16T12:05:16Z",
     "createdAt": "2026-12-14T01:15:21Z",
     "licence": "Custom licence",
     "language": "C++",
@@ -1998,12 +2354,12 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "v1.3.0",
-     "at": "2026-12-15T15:57:31Z"
+     "tag": "v1.3.1",
+     "at": "2026-12-16T12:05:16Z"
     }
    },
-   "trending": 1,
-   "today": 1,
+   "trending": 2,
+   "today": 2,
    "stale": false
   },
   {
@@ -2029,7 +2385,7 @@
     "fullName": "null-pointer-it/vise-street-scene",
     "description": "Free-roam street races for GTA VI (VISE mod)",
     "lead": "Free-roam street races for GTA VI, as a script for VISE.",
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "pushedAt": "2026-12-15T13:49:38Z",
     "createdAt": "2026-12-12T20:39:31Z",
@@ -2043,8 +2399,8 @@
      "at": "2026-12-14T15:05:41Z"
     }
    },
-   "trending": 0,
-   "today": 0,
+   "trending": 1,
+   "today": 1,
    "stale": false
   },
   {
@@ -2108,16 +2464,15 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "pauliusmed/gta-kaunas-2",
-    "description": "GTA VI lietuviškas vertimas Xbox build'ui per LARP/Vodka: 556 tūkst. eilučių su subtitrais; pavadinimas — iš legendinio GTA Kaunas (Vice City) modo",
-    "lead": "Neoficialus GTA VI lietuvių kalbos vertimo modas (beta 0.4.19), skirtas Xbox Series X|S kopijai, paleidžiamai Windows aplinkoje per LARP (CNF) arba Vodka.",
+    "description": "Lietuviškas vertimas su subtitrais (556 tūkst. eilučių) Xbox build'ui per LARP/Vodka sluoksnius; pavadinimas — iš legendinio lietuviško Vice City modo „Kaunas“.",
+    "lead": "Neoficialus lietuvių kalbos vertimo modas (beta 0.4.21), skirtas Xbox Series X|S kopijai, paleidžiamai Windows aplinkoje per LARP (CNF) arba Vodka.",
     "stars": 2,
     "forks": 0,
-    "pushedAt": "2026-12-16T00:19:17Z",
+    "pushedAt": "2026-12-16T16:12:29Z",
     "createdAt": "2026-12-07T22:51:58Z",
     "licence": "GPL-3.0",
     "language": "Rust",
     "topics": [
-     "gta-vi",
      "larp",
      "lithuanian",
      "mod",
@@ -2126,8 +2481,8 @@
     "homepage": "https://discord.com/invite/VhahX7hMwZ",
     "archived": false,
     "release": {
-     "tag": "v0.4.19",
-     "at": "2026-12-16T00:19:17Z"
+     "tag": "v0.4.21",
+     "at": "2026-12-16T16:12:55Z"
     }
    },
    "trending": 1,
@@ -2173,7 +2528,7 @@
     "lead": "A portable Windows launcher that installs the game, manages its PC ports and keeps itself up to date.",
     "stars": 3,
     "forks": 0,
-    "pushedAt": "2026-12-15T19:38:00Z",
+    "pushedAt": "2026-12-16T17:12:58Z",
     "createdAt": "2026-12-10T00:01:33Z",
     "licence": "No licence",
     "language": "TypeScript",
@@ -2188,8 +2543,8 @@
     "homepage": "https://ignite-pc.vercel.app/",
     "archived": false,
     "release": {
-     "tag": "v1.0.9",
-     "at": "2026-12-15T19:38:12Z"
+     "tag": "v1.0.11",
+     "at": "2026-12-16T13:00:57Z"
     }
    },
    "trending": 1,
@@ -2225,12 +2580,12 @@
    "gh": {
     "fullName": "iMex6K/ExtendedShops",
     "description": "ExtendedShops puts every hairstyle, beard, tattoo, piercing, make-up, nail style and grill of GTA VI into the games own shops, for Jason and for Lucia. It unlocks over 5,000 styles.",
-    "lead": "Every hairstyle, tattoo, piercing, make-up, nail style and grill of GTA VI, in the game's own shops, for Jason and Lucia. No trainer menu.",
-    "stars": 25,
-    "forks": 2,
-    "pushedAt": "2026-12-16T07:02:13Z",
+    "lead": "Every hairstyle, tattoo, piercing, make-up, nail style and grill of GTA VI, in the game's own shops, fitted to Jason and Lucia. No trainer menu.",
+    "stars": 31,
+    "forks": 3,
+    "pushedAt": "2026-12-16T18:56:10Z",
     "createdAt": "2026-12-10T05:32:22Z",
-    "licence": "GPL-3.0",
+    "licence": "Custom licence",
     "language": "C++",
     "topics": [],
     "homepage": null,
@@ -2240,8 +2595,8 @@
      "at": "2026-12-15T23:34:08Z"
     }
    },
-   "trending": 20,
-   "today": 7,
+   "trending": 26,
+   "today": 13,
    "stale": false
   },
   {
@@ -2293,14 +2648,14 @@
    "endorsePoints": 0,
    "gh": {
     "fullName": "sunsetcomp/LarpX",
-    "description": "WPF/PowerShell launcher for LarpCity builds: VRAM profiles, shader-cache import, FPS graph, safe Windows tuning.",
-    "lead": "Полностью переписанный лаунчер GTA VI Recomp (неофициальный PC-рекомпилятор) на Rust + Tauri 2 + TypeScript/Vite/WebView2 — вместо PowerShell-скрипта с WPF. Старый лаунчер (LarpX.ps1, v2.7.0) остаётся рабочим и не изменялся.",
-    "stars": 5,
+    "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates.",
+    "lead": "LarpX Next is a modern launcher for GTA VI Recomp (an unofficial PC recompilation project) built with Rust + Tauri 2 + TypeScript (Vite) + WebView2. One lightweight exe: game and runner launching, performance tuning, an AI assistant, a general online chat…",
+    "stars": 6,
     "forks": 0,
-    "pushedAt": "2026-12-16T07:01:07Z",
+    "pushedAt": "2026-12-16T12:31:42Z",
     "createdAt": "2026-12-10T11:28:32Z",
     "licence": "GPL-3.0",
-    "language": "PowerShell",
+    "language": "TypeScript",
     "topics": [
      "fps",
      "game-launcher",
@@ -2309,15 +2664,15 @@
      "powershell",
      "shader-cache"
     ],
-    "homepage": null,
+    "homepage": "https://sunsetcomp.github.io/LarpX/",
     "archived": false,
     "release": {
-     "tag": "v3.2.2",
-     "at": "2026-12-16T06:59:54Z"
+     "tag": "v3.6.5",
+     "at": "2026-12-16T11:25:02Z"
     }
    },
-   "trending": 0,
-   "today": 0,
+   "trending": 1,
+   "today": 1,
    "stale": false
   },
   {
@@ -2352,7 +2707,7 @@
     "lead": "A fan-made French dub for GTA VI on PC runners. Voice actors record the scenes; a small native mod plays their voices while the game runs.",
     "stars": 6,
     "forks": 0,
-    "pushedAt": "2026-12-16T01:11:09Z",
+    "pushedAt": "2026-12-16T18:17:56Z",
     "createdAt": "2026-12-13T23:22:58Z",
     "licence": "GPL-3.0",
     "language": "Python",
@@ -2360,8 +2715,8 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "v0.5.0",
-     "at": "2026-12-15T17:00:00Z"
+     "tag": "v0.6.1",
+     "at": "2026-12-16T18:17:57Z"
     }
    },
    "trending": 5,
@@ -2453,7 +2808,7 @@
     "fullName": "bwcon/vice-mission-replay",
     "description": "Replay your finished story missions in LarpCity or Vodka, from the beginning or from your favorite part",
     "lead": "Play your finished story missions again in LarpCity or Vodka, from the beginning or from your favorite part. The story mode has no replay menu. This mod adds one.",
-    "stars": 6,
+    "stars": 7,
     "forks": 0,
     "pushedAt": "2026-12-15T00:36:54Z",
     "createdAt": "2026-12-14T08:23:55Z",
@@ -2464,8 +2819,8 @@
     "archived": false,
     "release": null
    },
-   "trending": 4,
-   "today": 0,
+   "trending": 5,
+   "today": 1,
    "stale": false
   },
   {
@@ -2481,8 +2836,8 @@
     {
      "build": "vodka",
      "name": "vodka",
-     "yes": 1,
-     "n": 1,
+     "yes": 2,
+     "n": 2,
      "dev": true
     }
    ],
@@ -2517,7 +2872,7 @@
    "also": [],
    "listedAt": "2026-12-14T05:55:32.685Z",
    "createdAt": "2026-12-14T05:55:32.685Z",
-   "likes": 0,
+   "likes": 1,
    "works": [
     {
      "build": "vodka",
@@ -2601,9 +2956,9 @@
     "fullName": "michaelpopi1/GTA-VI-Rich-Presence",
     "description": "Live, spoiler-free Discord Rich Presence mod for GTA VI (1.0.2.1) with Listening radio mode & 25 station logos, 160 Leonida regions, 323 vehicles, JoySystem game covers, runner branding, presets, and an in-game VISE menu. Works with Discord, Equibop & Vesktop on Windows, Linux, and SteamOS.",
     "lead": "It's been really fun working on this, and I hope you guys like it! You can leave any ideas or bug reports in the issues tab if you'd like. Thank you! :)",
-    "stars": 9,
+    "stars": 12,
     "forks": 0,
-    "pushedAt": "2026-12-16T06:10:48Z",
+    "pushedAt": "2026-12-16T17:14:48Z",
     "createdAt": "2026-12-14T01:41:00Z",
     "licence": "GPL-3.0",
     "language": "Python",
@@ -2622,8 +2977,8 @@
      "at": "2026-12-16T02:22:51Z"
     }
    },
-   "trending": 6,
-   "today": 4,
+   "trending": 9,
+   "today": 7,
    "stale": false
   },
   {
@@ -2648,10 +3003,10 @@
    "gh": {
     "fullName": "Emerydomic/VI-Radio-Apple-Music",
     "description": "Open-source Apple Music edition of VI Radio for GTA VI. Mod de código abierto de VI Radio para Apple Music en GTA VI. AI-assisted / Hecho con asistencia de IA.",
-    "lead": "SHA-256: 68f787ed6efd8170188b737be5ee9c4d64b770781568b992b3428d020e3b5c13. See checksums / sumas de verificación.",
+    "lead": "v0.3.3 ZIP SHA-256 · 68f787ed6efd8170188b737be5ee9c4d64b770781568b992b3428d020e3b5c13.",
     "stars": 4,
     "forks": 0,
-    "pushedAt": "2026-12-14T14:46:21Z",
+    "pushedAt": "2026-12-16T16:16:50Z",
     "createdAt": "2026-12-14T02:00:28Z",
     "licence": "MIT",
     "language": "Rust",
@@ -2659,8 +3014,8 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "apple-v0.3.2",
-     "at": "2026-12-14T02:17:45Z"
+     "tag": "apple-v0.3.3",
+     "at": "2026-12-16T16:22:10Z"
     }
    },
    "trending": 2,
@@ -2675,7 +3030,7 @@
    "also": [],
    "listedAt": "2026-12-14T00:49:38.928Z",
    "createdAt": "2026-12-14T00:49:38.928Z",
-   "likes": 10,
+   "likes": 11,
    "works": [
     {
      "build": "cnf",
@@ -2701,8 +3056,8 @@
     {
      "build": "vodka-rdna",
      "name": "vodka-rdna",
-     "yes": 1,
-     "n": 1
+     "yes": 2,
+     "n": 2
     },
     {
      "build": "clancy-larp",
@@ -2738,9 +3093,9 @@
     "fullName": "PlaySixM/launcher",
     "description": "SixM launcher: Windows installer and updater source (MPL-2.0) and alpha releases",
     "lead": "SixM is a multiplayer platform for shared freeroam in a supported game installation. SixM Online is its official world. Players join a common marina area, see other connected players and can request shared vehicles through the in-game menu. Each player runs…",
-    "stars": 183,
+    "stars": 192,
     "forks": 1,
-    "pushedAt": "2026-12-16T02:31:53Z",
+    "pushedAt": "2026-12-16T16:41:27Z",
     "createdAt": "2026-12-13T17:22:48Z",
     "licence": "MPL-2.0",
     "language": "C#",
@@ -2759,8 +3114,8 @@
      "at": "2026-12-16T02:31:54Z"
     }
    },
-   "trending": 179,
-   "today": 71,
+   "trending": 188,
+   "today": 80,
    "stale": false
   },
   {
@@ -2819,7 +3174,7 @@
    "also": [],
    "listedAt": "2026-12-13T22:39:47.780Z",
    "createdAt": "2026-12-13T22:39:47.780Z",
-   "likes": 2,
+   "likes": 3,
    "works": [
     {
      "build": "cnf",
@@ -2855,7 +3210,7 @@
     "fullName": "vilaherba-design/gta6-vr",
     "description": "",
     "lead": "A virtual reality mod for GTA VI running on the larp Xbox Series emulator, made for the Meta Quest 3 with Virtual Desktop (VDXR OpenXR runtime). Other OpenXR headsets may work but are untested. No other mod loader is needed: you copy the files into larp's…",
-    "stars": 11,
+    "stars": 13,
     "forks": 2,
     "pushedAt": "2026-12-16T01:23:09Z",
     "createdAt": "2026-12-04T11:21:40Z",
@@ -2869,8 +3224,8 @@
      "at": "2026-12-16T01:23:09Z"
     }
    },
-   "trending": 8,
-   "today": 2,
+   "trending": 10,
+   "today": 4,
    "stale": false
   },
   {
@@ -3055,7 +3410,7 @@
    "also": [],
    "listedAt": "2026-12-13T22:03:55.378Z",
    "createdAt": "2026-12-13T22:03:55.378Z",
-   "likes": 1,
+   "likes": 2,
    "works": [
     {
      "build": "cnf",
@@ -3086,7 +3441,7 @@
     "lead": "An addon for Kerosene: GTA VI, Xbox Series build 1.0.2.1, story mode, offline only.",
     "stars": 19,
     "forks": 3,
-    "pushedAt": "2026-12-14T12:36:36Z",
+    "pushedAt": "2026-12-16T14:46:41Z",
     "createdAt": "2026-12-12T09:24:53Z",
     "licence": "GPL-3.0",
     "language": "C++",
@@ -3094,8 +3449,8 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "0.27.2",
-     "at": "2026-12-14T08:35:54Z"
+     "tag": "0.27.3",
+     "at": "2026-12-16T14:46:42Z"
     }
    },
    "trending": 9,
@@ -3402,7 +3757,7 @@
     "lead": "A ViceHook plugin for GTA VI that adds your own radio stations to the wheel and plays your music on them.",
     "stars": 2,
     "forks": 1,
-    "pushedAt": "2026-12-15T22:24:47Z",
+    "pushedAt": "2026-12-16T12:58:57Z",
     "createdAt": "2026-12-13T15:11:17Z",
     "licence": "AGPL-3.0",
     "language": "Rust",
@@ -3410,8 +3765,8 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "v2.1.0",
-     "at": "2026-12-15T22:26:40Z"
+     "tag": "v2.2.0",
+     "at": "2026-12-16T13:00:52Z"
     }
    },
    "trending": 1,
@@ -3565,7 +3920,7 @@
     "fullName": "LuckyHead11/ViceLauncher",
     "description": "Launcher for GTA VI PC port projects tracked at buildwatch.online. Installs, builds and runs them against your own game copy in a separate workspace, with presets, saves and run reports. Windows (WPF) and Linux (GTK 4 + Proton); contains no game files.",
     "lead": "ViceLauncher installs and runs the public GTA VI PC port projects in one window. It lists every build the trackers carry, scores each one against your PC, installs the one you pick into a folder on the game's drive, and starts it with the flags its own…",
-    "stars": 339,
+    "stars": 342,
     "forks": 7,
     "pushedAt": "2026-12-16T03:53:18Z",
     "createdAt": "2026-11-28T17:12:27Z",
@@ -3584,8 +3939,8 @@
      "at": "2026-12-16T03:55:05Z"
     }
    },
-   "trending": 16,
-   "today": 9,
+   "trending": 19,
+   "today": 12,
    "stale": false
   },
   {
@@ -3649,8 +4004,8 @@
     {
      "build": "vodka",
      "name": "vodka",
-     "yes": 2,
-     "n": 2,
+     "yes": 3,
+     "n": 3,
      "dev": true
     },
     {
@@ -3690,7 +4045,7 @@
    "also": [],
    "listedAt": "2026-12-13T04:50:31.748Z",
    "createdAt": "2026-12-13T04:50:31.748Z",
-   "likes": 4,
+   "likes": 5,
    "works": [
     {
      "build": "cnf",
@@ -3698,6 +4053,12 @@
      "yes": 2,
      "n": 2,
      "dev": true
+    },
+    {
+     "build": "larp-amd",
+     "name": "larp-amd",
+     "yes": 0,
+     "n": 1
     },
     {
      "build": "victoryx",
@@ -3852,7 +4213,7 @@
     "fullName": "cizana9804/yt-playlist-radio-vodka",
     "description": "VODKA Launcher (ViceHook) compatibility shim & extra features for YT Playlist Radio portwatch-verify-niuusx8cyjkd",
     "lead": "Puente de compatibilidad para usar YT Playlist Radio en VODKA Launcher. Compatibility bridge to run YT Playlist Radio on VODKA Launcher.",
-    "stars": 5,
+    "stars": 6,
     "forks": 0,
     "pushedAt": "2026-12-13T03:04:42Z",
     "createdAt": "2026-12-12T03:33:26Z",
@@ -3867,8 +4228,8 @@
     "archived": false,
     "release": null
    },
-   "trending": 1,
-   "today": 0,
+   "trending": 2,
+   "today": 1,
    "stale": false
   },
   {
@@ -3910,7 +4271,7 @@
     "lead": "Standalone, 100% original dedicated & community server host for Scarlett Launcher, licensed under Apache-2.0.",
     "stars": 4,
     "forks": 0,
-    "pushedAt": "2026-12-15T22:09:52Z",
+    "pushedAt": "2026-12-16T18:07:34Z",
     "createdAt": "2026-12-08T21:43:49Z",
     "licence": "Custom licence",
     "language": "C#",
@@ -3918,8 +4279,8 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "v2.5.9",
-     "at": "2026-12-15T22:12:14Z"
+     "tag": "v2.5.13",
+     "at": "2026-12-16T18:11:43Z"
     }
    },
    "trending": 2,
@@ -3972,7 +4333,7 @@
     "lead": "Portable single-file Windows desktop launcher (.exe, no installer) for running emulator forks and managing verified mods from gta6repo.com.",
     "stars": 2,
     "forks": 0,
-    "pushedAt": "2026-12-13T10:01:55Z",
+    "pushedAt": "2026-12-16T14:59:21Z",
     "createdAt": "2026-12-09T08:48:37Z",
     "licence": "GPL-3.0",
     "language": "Rust",
@@ -4170,9 +4531,9 @@
     "fullName": "Vonsek/AmericasM",
     "description": "Open-source Rust multiplayer mod, Direct2D launcher, and dedicated server with sandboxed Lua 5.4, C# (.NET 8), JS & WASM scripting.",
     "lead": "Website · Servers · Discord · Releases (v3.1.0) · Screenshots · Docs",
-    "stars": 199,
+    "stars": 200,
     "forks": 8,
-    "pushedAt": "2026-12-16T03:35:19Z",
+    "pushedAt": "2026-12-16T18:49:47Z",
     "createdAt": "2026-12-08T08:39:46Z",
     "licence": "AGPL-3.0",
     "language": "Rust",
@@ -4187,12 +4548,12 @@
     "homepage": "https://americasm.tech/",
     "archived": false,
     "release": {
-     "tag": "v3.1.3",
-     "at": "2026-12-15T23:07:14Z"
+     "tag": "v3.3.0",
+     "at": "2026-12-16T18:44:03Z"
     }
    },
-   "trending": 172,
-   "today": 6,
+   "trending": 173,
+   "today": 7,
    "stale": false
   },
   {
@@ -4217,10 +4578,10 @@
    "gh": {
     "fullName": "explitsy-arch/kozaku-launcher",
     "description": "Kozaku: free, open-source launcher for VODKA by skuza. Presets, Why is my FPS low?, Optimize PC, mods, game internet block. GPL-3.0",
-    "lead": "Kozaku-Launcher by explitsy, based on VODKA by skuza. Kozaku adds a launcher and one small game-layer fix (below); everything else in vodka.exe is VODKA v0.7.1, and all credit for it goes to skuza and the upstream larp contributors. Licensed under the…",
+    "lead": "Kozaku-Launcher by explitsy, based on VODKA by skuza. Kozaku adds a launcher and a few small game-layer changes (SMT-off core sizing, background mode); everything else in vodka.exe is VODKA v0.7.6, and all credit for it goes to skuza and the upstream larp…",
     "stars": 7,
     "forks": 0,
-    "pushedAt": "2026-12-14T20:42:37Z",
+    "pushedAt": "2026-12-16T17:39:56Z",
     "createdAt": "2026-12-12T14:53:20Z",
     "licence": "GPL-3.0",
     "language": "HLSL",
@@ -4228,8 +4589,8 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "v0.7.1-kozaku.4",
-     "at": "2026-12-14T17:02:40Z"
+     "tag": "v0.7.6-kozaku.1",
+     "at": "2026-12-16T17:39:57Z"
     }
    },
    "trending": 1,
@@ -4278,7 +4639,7 @@
     "fullName": "APOTHEKKER/GrandTheftMenu",
     "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]",
     "lead": "Player, weapons, vehicles, animals, missions, weather and more, right in the game with your controller. Native 4K interface, picture previews and a built-in ViceTuner for FPS, 120 Hz and frame generation. New in v0.8.6 · Money works again on PC, and the PC…",
-    "stars": 74,
+    "stars": 76,
     "forks": 5,
     "pushedAt": "2026-12-15T03:41:06Z",
     "createdAt": "2026-12-10T15:43:36Z",
@@ -4299,8 +4660,8 @@
      "at": "2026-12-14T17:03:30Z"
     }
    },
-   "trending": 59,
-   "today": 5,
+   "trending": 61,
+   "today": 7,
    "stale": false
   },
   {
@@ -4347,7 +4708,7 @@
     "fullName": "PEVsufferer/ViceCrash",
     "description": "Open-source Windows x64 DirectX 12 .asi crash catcher, D3D12 DRED GPU-fault analyzer, and diagnostic viewer",
     "lead": "Open-source Windows x64 DirectX 12 .asi crash catcher, D3D12 DRED GPU-fault analyzer, and diagnostic viewer.",
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "pushedAt": "2026-12-13T07:21:50Z",
     "createdAt": "2026-12-12T05:31:25Z",
@@ -4368,8 +4729,8 @@
      "at": "2026-12-13T06:11:41Z"
     }
    },
-   "trending": 1,
-   "today": 0,
+   "trending": 2,
+   "today": 1,
    "stale": false
   },
   {
@@ -4444,9 +4805,9 @@
     "fullName": "Noamb15/gta6-save-to-anything",
     "description": "GTA 6 Save to Anything: move your GTA VI saves between PS5, Xbox (beta) and 19 PC emulators (Victory, Mandy, VODKA, LarpCity, Leila, ReVIctory, kestrel-next and more), or from one emulator to another. One app. Free, open source.",
     "lead": "Move your GTA VI story saves anywhere, with one app. Website with step-by-step guides: noamb15.github.io/gta6-save-to-anything",
-    "stars": 84,
+    "stars": 89,
     "forks": 4,
-    "pushedAt": "2026-12-15T22:55:36Z",
+    "pushedAt": "2026-12-16T15:02:15Z",
     "createdAt": "2026-11-28T16:22:05Z",
     "licence": "MIT",
     "language": "Rust",
@@ -4465,8 +4826,8 @@
      "at": "2026-12-15T16:35:36Z"
     }
    },
-   "trending": 32,
-   "today": 10,
+   "trending": 37,
+   "today": 15,
    "stale": false
   },
   {
@@ -4492,9 +4853,9 @@
     "fullName": "JoJohanse/insideFM-local-zh",
     "description": "GTA VI real-time bilingual subtitle overlay as a VODKA ASI mod. portwatch-verify-l4lbqujcpcv2",
     "lead": "把 fishsub 打包成一个 VODKA 模组：游戏启动时字幕自动出现，游戏退出时自动关闭。不需要手动开启动器、不注入游戏内存。",
-    "stars": 10,
+    "stars": 9,
     "forks": 0,
-    "pushedAt": "2026-12-16T06:21:04Z",
+    "pushedAt": "2026-12-16T08:41:23Z",
     "createdAt": "2026-12-12T08:33:12Z",
     "licence": "Custom licence",
     "language": "PowerShell",
@@ -4502,12 +4863,12 @@
     "homepage": "https://github.com/JoJohanse/insideFM-local-zh",
     "archived": false,
     "release": {
-     "tag": "v1.1.0",
-     "at": "2026-12-14T12:56:52Z"
+     "tag": "v1.2.1",
+     "at": "2026-12-16T08:42:00Z"
     }
    },
-   "trending": 10,
-   "today": 1,
+   "trending": 9,
+   "today": 0,
    "stale": false
   },
   {
@@ -4647,7 +5008,7 @@
     "fullName": "SuperReshui/LeonidaInteractiveMap",
     "description": " in-game interactive collectibles & POI map overlay (Native Map projection + Standalone map/minimap) for ViceHook. 100% AI-generated, MIT, portwatch-verify-hgnx9vrvyuwu",
     "lead": "An in-game interactive collectibles & POI map overlay .asi plugin for GTA VI PC ports (LarpCity / larp + ViceHook.dll), combining MapGenie (English) and Gamersky (Chinese) datasets (8,900+ markers), with live English / 简体中文 UI switching, collection progress…",
-    "stars": 5,
+    "stars": 6,
     "forks": 2,
     "pushedAt": "2026-12-12T08:10:29Z",
     "createdAt": "2026-12-12T07:44:43Z",
@@ -4661,8 +5022,8 @@
      "at": "2026-12-12T07:46:48Z"
     }
    },
-   "trending": 5,
-   "today": 1,
+   "trending": 6,
+   "today": 2,
    "stale": false
   },
   {
@@ -4770,7 +5131,7 @@
     "fullName": "Kindeeer/local-achievements",
     "description": "Local achievements for GTA VI on PC (VODKA, LarpCity): unlock notices with sound and a full list on F7 or the pad's button. No account, no network.",
     "lead": "Achievements, a 100% checklist and a map for GTA VI on PC (VODKA, LarpCity and other builds), kept on your PC only. Two files in the mods folder: the mod, localachievements.dll (about 30 MB, with the map), and the photo pack, localachievements.pak (about 650…",
-    "stars": 7,
+    "stars": 8,
     "forks": 1,
     "pushedAt": "2026-12-15T13:42:47Z",
     "createdAt": "2026-12-11T19:50:59Z",
@@ -4784,8 +5145,8 @@
      "at": "2026-12-15T13:47:55Z"
     }
    },
-   "trending": 5,
-   "today": 3,
+   "trending": 6,
+   "today": 4,
    "stale": false
   },
   {
@@ -4841,9 +5202,9 @@
     "fullName": "Zockernext/leonida-patrol",
     "description": "Police mod for GTA VI: duty, dispatch radio, traffic stops, pursuits, arrests, weapon store and patrol car shop. Luau script for VISE.",
     "lead": "Leonida Patrol makes you a patrol officer in GTA VI. You pick your own stations, the radio crackles with calls, your officer answers in real Florida Highway Patrol 10-codes, and every stop ends with a call you have to get right: ticket, arrest or let them…",
-    "stars": 15,
+    "stars": 16,
     "forks": 4,
-    "pushedAt": "2026-12-14T19:15:05Z",
+    "pushedAt": "2026-12-16T09:57:34Z",
     "createdAt": "2026-12-11T14:21:06Z",
     "licence": "GPL-3.0",
     "language": "Luau",
@@ -4862,8 +5223,8 @@
      "at": "2026-12-14T19:14:47Z"
     }
    },
-   "trending": 8,
-   "today": 1,
+   "trending": 9,
+   "today": 2,
    "stale": false
   },
   {
@@ -4894,9 +5255,9 @@
     "fullName": "kunaiss/GTA-6-Custom-Radio-Station",
     "description": "Custom radio station mod that lets you upload your own music, you can play, pause, go to next song and the previous song, adjust the volume, name your station whatever you want and more!",
     "lead": "Add your own station to GTA VI's radio wheel. Play local music, YouTube playlists, Plex or Spotify. With game audio on, you can hear the music coming from your car, muffled through closed doors and fading as you walk away.",
-    "stars": 81,
-    "forks": 20,
-    "pushedAt": "2026-12-16T04:25:07Z",
+    "stars": 84,
+    "forks": 23,
+    "pushedAt": "2026-12-16T16:37:19Z",
     "createdAt": "2026-12-08T19:04:42Z",
     "licence": "No licence",
     "language": "C++",
@@ -4904,12 +5265,12 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "v1.8.0",
-     "at": "2026-12-15T22:52:15Z"
+     "tag": "v1.9.0",
+     "at": "2026-12-16T16:37:19Z"
     }
    },
-   "trending": 37,
-   "today": 2,
+   "trending": 40,
+   "today": 5,
    "stale": false
   },
   {
@@ -4960,7 +5321,7 @@
     "fullName": "HUKZSH/Dispatch-Life",
     "description": "Jobs, car showrooms and a garage for GTA VI story mode on Larp. One DLL, menu on F4.",
     "lead": "Jobs, car showrooms and a garage for GTA VI story mode on Larp. Made by HUKZSH.",
-    "stars": 13,
+    "stars": 12,
     "forks": 2,
     "pushedAt": "2026-12-12T22:02:18Z",
     "createdAt": "2026-12-10T21:26:39Z",
@@ -4974,8 +5335,8 @@
      "at": "2026-12-12T22:02:18Z"
     }
    },
-   "trending": 5,
-   "today": 1,
+   "trending": 4,
+   "today": 0,
    "stale": false
   },
   {
@@ -4986,16 +5347,16 @@
    "also": [],
    "listedAt": "2026-12-11T19:12:02.388Z",
    "createdAt": "2026-12-11T19:12:02.388Z",
-   "likes": 3,
+   "likes": 4,
    "works": [],
    "endorsePoints": 0,
    "gh": {
     "fullName": "Sylvester404/VICEHUSTLING",
     "description": "VICEHUSTLING turns GTA VI into a full street dealing career. Buy from the Plug, take orders by text and meet customers at drop-offs. Cook crack and meth, grow weed, run trap houses and hire workers. Rise from corner dealer to kingpin, take over gang turf, find hidden plugs and import kilos through t",
     "lead": "A drug dealing career for GTA VI story mode. Start with nothing in Vice City and work your way up from corner dealer to kingpin, in free roam.",
-    "stars": 21,
+    "stars": 23,
     "forks": 0,
-    "pushedAt": "2026-12-16T02:17:00Z",
+    "pushedAt": "2026-12-16T14:33:38Z",
     "createdAt": "2026-12-11T03:57:01Z",
     "licence": "Custom licence",
     "language": null,
@@ -5003,12 +5364,12 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "1.4.0",
-     "at": "2026-12-16T02:08:38Z"
+     "tag": "1.4.1",
+     "at": "2026-12-16T14:33:39Z"
     }
    },
-   "trending": 13,
-   "today": 3,
+   "trending": 15,
+   "today": 5,
    "stale": false
   },
   {
@@ -5095,7 +5456,7 @@
     "fullName": "Luckyyx02/After-Hours-Save-Editor",
     "description": "",
     "lead": "After Hours Save Lab A local Windows editor for GTA VI PC-port saves. Open a save · Edit supported data · Export a separate PC-port ZIP",
-    "stars": 6,
+    "stars": 7,
     "forks": 0,
     "pushedAt": "2026-12-10T10:03:30Z",
     "createdAt": "2026-12-10T06:56:58Z",
@@ -5109,8 +5470,8 @@
      "at": "2026-12-10T10:05:07Z"
     }
    },
-   "trending": 3,
-   "today": 0,
+   "trending": 4,
+   "today": 1,
    "stale": false
   },
   {
@@ -5142,9 +5503,9 @@
     "fullName": "itzdaimy/LeonidaCord",
     "description": "Discord presence for GTA VI PC",
     "lead": "LeonidaCord shows Grand Theft Auto VI on your Discord profile when you play through LarpCity or Vodka on Windows. Set it up once, then use your usual launcher. Discord shows the game title, artwork, and how long you've been playing.",
-    "stars": 6,
+    "stars": 8,
     "forks": 2,
-    "pushedAt": "2026-12-14T15:56:06Z",
+    "pushedAt": "2026-12-16T14:59:29Z",
     "createdAt": "2026-12-11T17:55:17Z",
     "licence": "MIT",
     "language": "C++",
@@ -5156,8 +5517,8 @@
      "at": "2026-12-14T15:58:07Z"
     }
    },
-   "trending": 3,
-   "today": 0,
+   "trending": 5,
+   "today": 2,
    "stale": false
   },
   {
@@ -5173,8 +5534,8 @@
     {
      "build": "vodka",
      "name": "vodka",
-     "yes": 2,
-     "n": 2,
+     "yes": 3,
+     "n": 3,
      "dev": true
     }
    ],
@@ -5183,9 +5544,9 @@
     "fullName": "ssyst3mfr/leonida-undead",
     "description": "Zombie wave mode for GTA VI story mode — rounds, shop, 3D mystery box, power-ups. Mode zombie pour GTA VI.",
     "lead": "Recorded on an earlier test build (French interface, extra test menu). · Enregistré sur une version de test antérieure (interface en français, menu de test).",
-    "stars": 8,
+    "stars": 10,
     "forks": 1,
-    "pushedAt": "2026-12-15T13:48:29Z",
+    "pushedAt": "2026-12-16T12:57:05Z",
     "createdAt": "2026-12-11T13:34:21Z",
     "licence": "Custom licence",
     "language": "C++",
@@ -5204,8 +5565,8 @@
      "at": "2026-12-15T13:48:30Z"
     }
    },
-   "trending": 6,
-   "today": 1,
+   "trending": 8,
+   "today": 3,
    "stale": false
   },
   {
@@ -5345,10 +5706,10 @@
    "gh": {
     "fullName": "gorys4121/Larp-FFB-mod",
     "description": "Steering wheel & physics-based Force Feedback mod for GTA 6 (larp / ViceHook). Supports Logitech DFGT/G25/G27/G29/G920/G923, dual wheel+pedal setups, and live tire-slip/counter-steer/curb/crash FFB.",
-    "lead": "Standalone DirectInput 8 steering wheel + physics-based Force Feedback .asi plugin for GTA 6 running on larp (1.0.2.1 Xbox Series build).",
-    "stars": 5,
+    "lead": "Universal DirectInput steering wheel, multi-device pedal/H-shifter, physics Force Feedback, realistic clutch/gearbox, dynamic camera (including First-Person cockpit DriveCam), and telemetry HUD mod (WheelFFB.asi) for GTA 6 (1.0.2.1 on vodka / larp).",
+    "stars": 6,
     "forks": 0,
-    "pushedAt": "2026-12-10T21:16:52Z",
+    "pushedAt": "2026-12-16T12:32:20Z",
     "createdAt": "2026-12-10T21:10:49Z",
     "licence": "No licence",
     "language": null,
@@ -5356,12 +5717,12 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "1.0.0",
-     "at": "2026-12-10T21:14:42Z"
+     "tag": "2.7.0",
+     "at": "2026-12-16T12:30:30Z"
     }
    },
-   "trending": 3,
-   "today": 2,
+   "trending": 4,
+   "today": 3,
    "stale": false
   },
   {
@@ -5471,7 +5832,7 @@
    "also": [],
    "listedAt": "2026-12-11T03:15:26.906Z",
    "createdAt": "2026-12-11T00:38:47.869Z",
-   "likes": 13,
+   "likes": 14,
    "works": [
     {
      "build": "bandaid",
@@ -5513,8 +5874,8 @@
     "fullName": "ReVIvedMP/ReVIved-MP",
     "description": "ReVIvedMP: free, open-source GTA VI (GTA 6) multiplayer for PC. Player-hosted dedicated servers, proximity voice chat, Lua plugins, server browser and launcher. revive.mp",
     "lead": "Download · Launcher · Progress · What works · Roadmap · Become a tester · Legal · Team",
-    "stars": 61,
-    "forks": 13,
+    "stars": 66,
+    "forks": 14,
     "pushedAt": "2026-12-15T16:37:44Z",
     "createdAt": "2026-12-09T07:08:24Z",
     "licence": "GPL-3.0",
@@ -5534,8 +5895,8 @@
      "at": "2026-12-15T16:37:44Z"
     }
    },
-   "trending": 56,
-   "today": 6,
+   "trending": 61,
+   "today": 11,
    "stale": false
   },
   {
@@ -5787,9 +6148,9 @@
     "fullName": "RParagon/Launcher-do-rafa",
     "description": "Launcher open-source que mantém o Victory NVIDIA atualizado (com backup das releases). Não inclui arquivos do jogo.",
     "lead": "Launcher open-source que deixa a sua versão do port sempre atualizada, para placa NVIDIA ou AMD:",
-    "stars": 762,
+    "stars": 771,
     "forks": 8,
-    "pushedAt": "2026-12-16T03:09:40Z",
+    "pushedAt": "2026-12-16T18:55:27Z",
     "createdAt": "2026-11-28T05:15:35Z",
     "licence": "Custom licence",
     "language": "C#",
@@ -5797,12 +6158,12 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "launcher-v4.5.21",
-     "at": "2026-12-16T03:01:18Z"
+     "tag": "launcher-v4.5.24",
+     "at": "2026-12-16T18:55:21Z"
     }
    },
-   "trending": 93,
-   "today": 20,
+   "trending": 102,
+   "today": 29,
    "stale": false
   },
   {
@@ -6024,7 +6385,7 @@
     "lead": "A community launcher for VIctory-based builds. Install, build, update and play community projects from one place, built with Tauri 2, React 19, TypeScript and Rust.",
     "stars": 4,
     "forks": 0,
-    "pushedAt": "2026-12-14T18:27:48Z",
+    "pushedAt": "2026-12-16T14:29:46Z",
     "createdAt": "2026-12-04T22:21:58Z",
     "licence": "GPL-3.0",
     "language": "Rust",
@@ -6039,8 +6400,8 @@
     "homepage": "https://fluxer.gg/3sMGYQjf",
     "archived": false,
     "release": {
-     "tag": "v3.1.6",
-     "at": "2026-12-14T18:39:13Z"
+     "tag": "v3.1.7",
+     "at": "2026-12-16T14:41:26Z"
     }
    },
    "trending": 2,
@@ -6084,7 +6445,7 @@
     "fullName": "contatoluisgibelli-star/GTA6-XUMA",
     "description": "Launcher moderno estilo Steam + Engine larp-xuma (NVIDIA & AMD) + Mod Menu In-Game (F4) + Multi-Conta Xbox",
     "lead": "Gerenciador & Compilador Open-Source de Ports GTA VI · Ranking PortWatch #1+ · Mod Menu Vice City ( F4 ) · VISF PT-BR ( +18 ) · Saves Unificados & Multi-Conta Xbox",
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "pushedAt": "2026-12-15T21:06:47Z",
     "createdAt": "2026-12-07T15:28:56Z",
@@ -6098,8 +6459,8 @@
      "at": "2026-12-15T21:06:48Z"
     }
    },
-   "trending": 1,
-   "today": 0,
+   "trending": 2,
+   "today": 1,
    "stale": false
   },
   {
@@ -6229,7 +6590,7 @@
     "lead": "Desktop launcher for Windows that installs, updates, and launches open-source compatibility runners (starting with LarpCity and extensible via a configurable multi-port catalog). Scarlett Launcher never includes, downloads, or distributes any game files: it…",
     "stars": 3,
     "forks": 0,
-    "pushedAt": "2026-12-15T22:52:16Z",
+    "pushedAt": "2026-12-16T18:07:32Z",
     "createdAt": "2026-12-08T19:48:43Z",
     "licence": "Custom licence",
     "language": "C++",
@@ -6244,8 +6605,8 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "v2.5.14",
-     "at": "2026-12-15T22:55:17Z"
+     "tag": "v2.5.18",
+     "at": "2026-12-16T18:10:50Z"
     }
    },
    "trending": 1,
@@ -6275,7 +6636,7 @@
     "fullName": "Cosatal/Vicky-Love",
     "description": "",
     "lead": "Play the whole game as Vicky, in place of Lucia: gameplay, missions and cutscenes. One file, no menu, nothing to set up.",
-    "stars": 5,
+    "stars": 6,
     "forks": 1,
     "pushedAt": "2026-12-10T18:00:23Z",
     "createdAt": "2026-12-10T17:54:36Z",
@@ -6286,8 +6647,8 @@
     "archived": false,
     "release": null
    },
-   "trending": 3,
-   "today": 0,
+   "trending": 4,
+   "today": 1,
    "stale": false
   },
   {
@@ -6445,7 +6806,7 @@
     "fullName": "Daniel-191/Leonida-VR",
     "description": "A project to bring full VR gameplay to an open-world game.",
     "lead": "Head-tracked LarpCity free roam for the Oculus Rift S.",
-    "stars": 10,
+    "stars": 11,
     "forks": 0,
     "pushedAt": "2026-12-13T16:33:03Z",
     "createdAt": "2026-12-09T10:35:14Z",
@@ -6456,8 +6817,8 @@
     "archived": false,
     "release": null
    },
-   "trending": 8,
-   "today": 0,
+   "trending": 9,
+   "today": 1,
    "stale": false
   },
   {
@@ -6515,7 +6876,7 @@
    "also": [],
    "listedAt": "2026-12-10T20:49:15.772Z",
    "createdAt": "2026-12-10T14:23:46.149Z",
-   "likes": 13,
+   "likes": 14,
    "works": [
     {
      "build": "cnf",
@@ -6533,8 +6894,8 @@
     {
      "build": "vodka",
      "name": "vodka",
-     "yes": 5,
-     "n": 7
+     "yes": 6,
+     "n": 8
     }
    ],
    "endorsePoints": 0,
@@ -6542,7 +6903,7 @@
     "fullName": "c4k3ss/GTA-VI-Spotify-Radio",
     "description": "Your Spotify as a real station on GTA VI's radio wheel, played through the game's own audio (larp mod)",
     "lead": "Your Spotify as a real station on GTA VI's radio wheel, played through the game's own audio",
-    "stars": 26,
+    "stars": 31,
     "forks": 11,
     "pushedAt": "2026-12-14T20:10:18Z",
     "createdAt": "2026-12-10T14:19:32Z",
@@ -6556,8 +6917,8 @@
      "at": "2026-12-13T17:24:05Z"
     }
    },
-   "trending": 26,
-   "today": 5,
+   "trending": 31,
+   "today": 10,
    "stale": false
   },
   {
@@ -6877,7 +7238,7 @@
    "also": [],
    "listedAt": "2026-12-10T12:12:17.095Z",
    "createdAt": "2026-12-10T12:12:17.095Z",
-   "likes": 3,
+   "likes": 4,
    "works": [],
    "endorsePoints": 0,
    "gh": {
@@ -6886,7 +7247,7 @@
     "lead": "Fly an FPV drone through the game's city with your own radio or a gamepad.",
     "stars": 24,
     "forks": 4,
-    "pushedAt": "2026-12-16T05:19:16Z",
+    "pushedAt": "2026-12-16T08:01:22Z",
     "createdAt": "2026-12-07T08:33:36Z",
     "licence": "GPL-3.0",
     "language": "Rust",
@@ -6894,8 +7255,8 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "v0.12.0",
-     "at": "2026-12-14T13:01:20Z"
+     "tag": "v0.13.0",
+     "at": "2026-12-16T08:01:23Z"
     }
    },
    "trending": 14,
@@ -6967,8 +7328,14 @@
     {
      "build": "vodka",
      "name": "vodka",
-     "yes": 7,
-     "n": 8
+     "yes": 9,
+     "n": 10
+    },
+    {
+     "build": "vodka-rdna",
+     "name": "vodka-rdna",
+     "yes": 1,
+     "n": 1
     }
    ],
    "endorsePoints": 0,
@@ -6976,9 +7343,9 @@
     "fullName": "Sumo1433/SumoNoir-Achievements",
     "description": "SumoNoir Achievements: unlock notifications, a progress list and the 100% checklist for the GTA VI ports / плашки, список и чек-лист 100% для портов GTA VI",
     "lead": "SumoNoir Achievements Unlock notifications, a progress list and the game's 100% checklist, right in the game.",
-    "stars": 36,
+    "stars": 39,
     "forks": 1,
-    "pushedAt": "2026-12-15T19:34:53Z",
+    "pushedAt": "2026-12-16T12:09:18Z",
     "createdAt": "2026-12-07T19:04:28Z",
     "licence": "Custom licence",
     "language": "Rust",
@@ -6997,8 +7364,8 @@
      "at": "2026-12-15T16:33:20Z"
     }
    },
-   "trending": 33,
-   "today": 6,
+   "trending": 36,
+   "today": 9,
    "stale": false
   },
   {
@@ -7159,7 +7526,7 @@
     "lead": "Las Vegas is a free Windows launcher for the Xbox Series PC emulators. It installs, updates and opens VODKA, LarpCity, MiniXS and larp-amd with the right settings for your GPU. It also has one-click mods for each emulator, shader preloading, save backups and…",
     "stars": 5,
     "forks": 2,
-    "pushedAt": "2026-12-16T07:00:23Z",
+    "pushedAt": "2026-12-16T18:15:40Z",
     "createdAt": "2026-12-09T23:04:02Z",
     "licence": "No licence",
     "language": "PowerShell",
@@ -7218,7 +7585,7 @@
     "fullName": "jimokulou2-ops/gamesub-overlay",
     "description": "Standalone GTA VI audio-fingerprint subtitle overlay built on the GameSub / LocalizationPlus backend (GPL-3.0)",
     "lead": "Understand every line the game throws at you. Real-time subtitles for GTA VI on PC: radio and podcasts, songs, pedestrians and the police radio.",
-    "stars": 30,
+    "stars": 31,
     "forks": 1,
     "pushedAt": "2026-12-08T15:20:58Z",
     "createdAt": "2026-12-07T23:54:41Z",
@@ -7237,8 +7604,8 @@
      "at": "2026-12-08T06:36:28Z"
     }
    },
-   "trending": 24,
-   "today": 1,
+   "trending": 25,
+   "today": 2,
    "stale": false
   },
   {
@@ -7249,7 +7616,7 @@
    "also": [],
    "listedAt": "2026-12-10T11:40:48.922Z",
    "createdAt": "2026-12-10T03:44:40.980Z",
-   "likes": 9,
+   "likes": 10,
    "works": [
     {
      "build": "clancy-larp",
@@ -7288,9 +7655,9 @@
     "fullName": "VI-MP/VI-MP",
     "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, VIctory and more.",
     "lead": "Multiplayer for GTA VI, in the spirit of FiveM and alt:V. Download vimp.app Discord Fluxer Docs",
-    "stars": 37,
-    "forks": 14,
-    "pushedAt": "2026-12-16T06:13:54Z",
+    "stars": 43,
+    "forks": 18,
+    "pushedAt": "2026-12-16T18:50:32Z",
     "createdAt": "2026-12-10T03:29:06Z",
     "licence": "GPL-3.0",
     "language": "C++",
@@ -7305,12 +7672,12 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "v0.3.2",
-     "at": "2026-12-15T13:00:22Z"
+     "tag": "v0.3.4",
+     "at": "2026-12-16T18:11:21Z"
     }
    },
-   "trending": 37,
-   "today": 9,
+   "trending": 43,
+   "today": 15,
    "stale": false
   },
   {
@@ -7619,7 +7986,7 @@
     "fullName": "PEVsufferer/ViceASI",
     "description": "Small, auditable x64 proxy ASI loader (dinput8 / winmm / version)",
     "lead": "A small, readable x64 ASI loader with a native Setup & Plugin Manager. One DLL next to a game loads your .asi plugins at startup, and ViceASI-Setup.exe installs it for you.",
-    "stars": 3,
+    "stars": 4,
     "forks": 0,
     "pushedAt": "2026-12-13T07:21:47Z",
     "createdAt": "2026-12-10T02:26:09Z",
@@ -7640,8 +8007,8 @@
      "at": "2026-12-13T06:11:38Z"
     }
    },
-   "trending": 2,
-   "today": 0,
+   "trending": 3,
+   "today": 1,
    "stale": false
   },
   {
@@ -7652,7 +8019,7 @@
    "also": [],
    "listedAt": "2026-12-10T02:25:37.195Z",
    "createdAt": "2026-12-10T02:24:21.167Z",
-   "likes": 10,
+   "likes": 11,
    "works": [
     {
      "build": "cnf",
@@ -7673,7 +8040,7 @@
     "fullName": "vyksav/4PlayersCoop",
     "description": "2-4 Player Local Co-op Mod for GTA VI",
     "lead": "Experience GTA VI Story Mode with up to three friends through shared-screen cooperative gameplay. Play locally on the same PC or remotely using input-streaming tools, without dedicated multiplayer servers.",
-    "stars": 137,
+    "stars": 143,
     "forks": 9,
     "pushedAt": "2026-12-16T05:57:12Z",
     "createdAt": "2026-12-09T22:40:30Z",
@@ -7687,8 +8054,8 @@
      "at": "2026-12-16T05:41:57Z"
     }
    },
-   "trending": 105,
-   "today": 4,
+   "trending": 111,
+   "today": 10,
    "stale": false
   },
   {
@@ -7745,12 +8112,12 @@
     "fullName": "trevaun23/ViceNET",
     "description": "NPCs in GTA that talk, remember, react and act.",
     "lead": "AI NPCs for GTA VI story mode. Talk to anyone in Vice City by typing or with your microphone, and they answer out loud, remember you, text you, come over and get on with their own lives.",
-    "stars": 47,
+    "stars": 48,
     "forks": 5,
-    "pushedAt": "2026-12-16T07:03:28Z",
+    "pushedAt": "2026-12-16T13:05:19Z",
     "createdAt": "2026-12-10T01:33:30Z",
     "licence": "MIT",
-    "language": "C++",
+    "language": "Go",
     "topics": [],
     "homepage": null,
     "archived": false,
@@ -7759,8 +8126,8 @@
      "at": "2026-12-15T08:52:06Z"
     }
    },
-   "trending": 41,
-   "today": 4,
+   "trending": 42,
+   "today": 5,
    "stale": false
   },
   {
@@ -7925,7 +8292,7 @@
     "lead": "Make it yours. A single-player trainer, launcher and experimental creator SDK for building and sharing your own tools.",
     "stars": 11,
     "forks": 0,
-    "pushedAt": "2026-12-16T04:39:18Z",
+    "pushedAt": "2026-12-16T18:49:39Z",
     "createdAt": "2026-12-01T01:44:49Z",
     "licence": "GPL-3.0",
     "language": "C++",
@@ -7992,7 +8359,7 @@
     "fullName": "ApolloVulpez/QuicksilverVI",
     "description": "Closed-source VISE plugin for GTA VI 1.0.2.1. Releases and information only.",
     "lead": "QuicksilverVI is a VISE plugin for GTA VI 1.0.2.1. It gives powers to Jason and Lucia by slowing time to 0.05x while they keep their real-time movement, animation and physics. Optional abilities add heavy mass, a sky-blue trail, touch ragdoll, smash-through…",
-    "stars": 8,
+    "stars": 9,
     "forks": 0,
     "pushedAt": "2026-12-15T16:59:42Z",
     "createdAt": "2026-12-09T00:15:57Z",
@@ -8006,8 +8373,8 @@
      "at": "2026-12-13T05:10:22Z"
     }
    },
-   "trending": 3,
-   "today": 0,
+   "trending": 4,
+   "today": 1,
    "stale": false
   },
   {
@@ -8027,7 +8394,7 @@
     "fullName": "AvixWinner/open-all-interiors",
     "description": "Open All Interiors: a mod for larp-winner (GPL-3.0-or-later). Needs VISE. No game files.",
     "lead": "A mod for larp-winner: go anywhere in the game world. Version V1.",
-    "stars": 23,
+    "stars": 25,
     "forks": 0,
     "pushedAt": "2026-12-09T06:44:36Z",
     "createdAt": "2026-12-09T06:35:12Z",
@@ -8041,8 +8408,8 @@
      "at": "2026-12-09T06:37:48Z"
     }
    },
-   "trending": 14,
-   "today": 1,
+   "trending": 16,
+   "today": 3,
    "stale": false
   },
   {
@@ -8178,7 +8545,7 @@
     "fullName": "dkznnsx/yt-playlist-radio",
     "description": "",
     "lead": "Play your YouTube or YouTube Music playlists through a custom GTA VI station in Story Mode. Once configured, the station plays without an open browser window.",
-    "stars": 10,
+    "stars": 11,
     "forks": 1,
     "pushedAt": "2026-12-10T14:22:13Z",
     "createdAt": "2026-12-09T23:22:30Z",
@@ -8192,7 +8559,7 @@
      "at": "2026-12-10T14:22:14Z"
     }
    },
-   "trending": 4,
+   "trending": 5,
    "today": 0,
    "stale": false
   },
@@ -8204,7 +8571,7 @@
    "also": [],
    "listedAt": "2026-12-09T23:28:34.377Z",
    "createdAt": "2026-12-09T23:23:56.686Z",
-   "likes": 1,
+   "likes": 2,
    "works": [
     {
      "build": "vodka",
@@ -8232,7 +8599,7 @@
     "fullName": "PEVsufferer/VImenu",
     "description": "Single-player mod menu & trainer with God Mode, vehicle spawning, weather control, and a built-in launcher/injector.",
     "lead": "VImenu is a single-player mod menu and trainer for DirectX 12: God Mode, super jump, anti-gravity vehicles, instant braking, weapon loadouts, weather and time control, and teleportation. It is one file, VImenu.asi, loaded by a standard ASI loader or by VISE.",
-    "stars": 13,
+    "stars": 14,
     "forks": 3,
     "pushedAt": "2026-12-13T19:44:06Z",
     "createdAt": "2026-12-09T19:04:28Z",
@@ -8253,8 +8620,8 @@
      "at": "2026-12-13T19:37:58Z"
     }
    },
-   "trending": 12,
-   "today": 0,
+   "trending": 13,
+   "today": 1,
    "stale": false
   },
   {
@@ -8375,7 +8742,7 @@
     "lead": "An independent Linux desktop launcher and runtime manager for Xbox Series compatibility runtimes.",
     "stars": 7,
     "forks": 0,
-    "pushedAt": "2026-12-13T14:20:56Z",
+    "pushedAt": "2026-12-16T14:54:17Z",
     "createdAt": "2026-12-09T17:10:07Z",
     "licence": "MPL-2.0",
     "language": "Rust",
@@ -8485,7 +8852,7 @@
     "fullName": "PEVsufferer/ViceCam",
     "description": "Standalone DX12 freecam, teleport, and benchmark overlay with controller + KBM support and waypoint tours.",
     "lead": "FreeCam, Teleport & Benchmarker — a lightweight DirectX 12 camera .asi plugin with a Vice-Neon trainer overlay, simultaneous Controller + Keyboard/Mouse navigation, and persisted waypoint tours.",
-    "stars": 6,
+    "stars": 7,
     "forks": 0,
     "pushedAt": "2026-12-13T19:44:08Z",
     "createdAt": "2026-12-09T00:20:05Z",
@@ -8506,8 +8873,8 @@
      "at": "2026-12-13T19:38:04Z"
     }
    },
-   "trending": 4,
-   "today": 0,
+   "trending": 5,
+   "today": 1,
    "stale": false
   },
   {
@@ -8582,10 +8949,10 @@
    "gh": {
     "fullName": "iamdopamine/Meritline",
     "description": "A lightweight, native achievement overlay with real-time tracking, automatic localization, minimalist UI, and seamless Xbox controller integration.",
-    "lead": "A native, lightweight achievement overlay for unofficial GTA VI PC runtimes, designed to restore the console achievement experience on PC.",
-    "stars": 47,
+    "lead": "A native, console-inspired achievement experience for compatible GTA VI PC runtimes.",
+    "stars": 48,
     "forks": 2,
-    "pushedAt": "2026-12-15T18:30:31Z",
+    "pushedAt": "2026-12-16T18:29:47Z",
     "createdAt": "2026-12-08T14:28:04Z",
     "licence": "Custom licence",
     "language": "HTML",
@@ -8594,8 +8961,8 @@
     "archived": false,
     "release": null
    },
-   "trending": 34,
-   "today": 3,
+   "trending": 35,
+   "today": 4,
    "stale": false
   },
   {
@@ -8689,7 +9056,7 @@
     "fullName": "DismalWraps/VIctory-Launcher",
     "description": "Launcher for VIctory (among others) and its forks: download, build, prepare, start, and measure what each fork runs at on your PC.",
     "lead": "A window to download, build, prepare and start VIctory and its forks on Windows, and to see what each of them really runs at on your PC.",
-    "stars": 52,
+    "stars": 51,
     "forks": 5,
     "pushedAt": "2026-12-15T21:59:44Z",
     "createdAt": "2026-11-28T14:57:29Z",
@@ -8703,7 +9070,7 @@
      "at": "2026-12-15T21:59:45Z"
     }
    },
-   "trending": 2,
+   "trending": 1,
    "today": 0,
    "stale": false
   },
@@ -8737,7 +9104,7 @@
     "lead": "Co-op for America on ViceHook: the players of a lobby see each other in free roam. Built as Multi.asi, installed beside ViceHook.dll.",
     "stars": 21,
     "forks": 5,
-    "pushedAt": "2026-12-13T16:50:59Z",
+    "pushedAt": "2026-12-16T08:16:30Z",
     "createdAt": "2026-12-07T09:54:37Z",
     "licence": "Custom licence",
     "language": "Rust",
@@ -8761,7 +9128,7 @@
    "also": [],
    "listedAt": "2026-12-09T21:18:01.385Z",
    "createdAt": "2026-12-08T20:54:25.591Z",
-   "likes": 8,
+   "likes": 9,
    "works": [
     {
      "build": "cnf",
@@ -8787,7 +9154,7 @@
     "fullName": "Cosatal/Mandy-love",
     "description": "",
     "lead": "Play the whole game as Mandy, in place of Lucia: gameplay, missions and cutscenes. One file, no menu, nothing to set up.",
-    "stars": 36,
+    "stars": 37,
     "forks": 2,
     "pushedAt": "2026-12-15T13:23:45Z",
     "createdAt": "2026-12-08T18:21:13Z",
@@ -8798,8 +9165,8 @@
     "archived": false,
     "release": null
    },
-   "trending": 23,
-   "today": 1,
+   "trending": 24,
+   "today": 2,
    "stale": false
   },
   {
@@ -8857,7 +9224,7 @@
    "also": [],
    "listedAt": "2026-12-08T13:30:18.218Z",
    "createdAt": "2026-12-08T13:30:18.218Z",
-   "likes": 10,
+   "likes": 11,
    "works": [
     {
      "build": "cnf",
@@ -8874,8 +9241,14 @@
     {
      "build": "vodka",
      "name": "vodka",
-     "yes": 2,
-     "n": 2
+     "yes": 3,
+     "n": 3
+    },
+    {
+     "build": "vodka-rdna",
+     "name": "vodka-rdna",
+     "yes": 1,
+     "n": 1
     }
    ],
    "endorsePoints": 0,
@@ -8883,7 +9256,7 @@
     "fullName": "Sweet-Victory/protagonist-swap-mod",
     "description": "Play as a side character in place of Lucia or Jason. One drop-in file for the official Darner and CNF, with an F5 menu.",
     "lead": "Play the game with any story character in place of Lucia or Jason: their own face, body, hair and outfits, with the protagonist's moves, phone, missions and cutscenes unchanged.",
-    "stars": 159,
+    "stars": 161,
     "forks": 13,
     "pushedAt": "2026-12-13T01:08:31Z",
     "createdAt": "2026-12-06T00:49:18Z",
@@ -8897,8 +9270,8 @@
      "at": "2026-12-11T18:03:37Z"
     }
    },
-   "trending": 90,
-   "today": 3,
+   "trending": 92,
+   "today": 5,
    "stale": false
   },
   {
@@ -8909,7 +9282,7 @@
    "also": [],
    "listedAt": "2026-12-08T13:30:17.581Z",
    "createdAt": "2026-12-08T13:30:17.581Z",
-   "likes": 3,
+   "likes": 4,
    "works": [
     {
      "build": "cnf",
@@ -8920,6 +9293,12 @@
     {
      "build": "victory-xmem",
      "name": "VIctory-xmem",
+     "yes": 1,
+     "n": 1
+    },
+    {
+     "build": "vodka",
+     "name": "vodka",
      "yes": 1,
      "n": 1
     }
@@ -8983,7 +9362,7 @@
     "fullName": "sov87/hdr-larp",
     "description": "fixes hdr for larp and associated forks",
     "lead": "A ReShade 6.8+ add-on (larp-hdr.addon64) that unlocks and fixes native HDR10 / scRGB rendering for larp and larp-based forks (including larp-dilih and other D3D12 forks).",
-    "stars": 34,
+    "stars": 36,
     "forks": 2,
     "pushedAt": "2026-12-11T20:21:27Z",
     "createdAt": "2026-12-07T02:28:04Z",
@@ -8997,8 +9376,8 @@
      "at": "2026-12-11T20:21:44Z"
     }
    },
-   "trending": 19,
-   "today": 1,
+   "trending": 21,
+   "today": 3,
    "stale": false
   },
   {
@@ -9033,7 +9412,7 @@
    "also": [],
    "listedAt": "2026-12-08T12:35:29.383Z",
    "createdAt": "2026-12-08T12:35:29.383Z",
-   "likes": 41,
+   "likes": 44,
    "works": [
     {
      "build": "cnf",
@@ -9061,6 +9440,12 @@
      "name": "vodka",
      "yes": 13,
      "n": 13
+    },
+    {
+     "build": "vodka-rdna",
+     "name": "vodka-rdna",
+     "yes": 1,
+     "n": 1
     }
    ],
    "endorsePoints": 0,
@@ -9068,9 +9453,9 @@
     "fullName": "ACDevkit/Kerosene",
     "description": "GTA VI Mod Menu / Trainer for VIctory, foxhound, darner, larp, Ocean Drive and Vodka",
     "lead": "A story-mode menu for GTA VI (Xbox Series build 1.0.2.1) running under VIctory, foxhound, darner, larp (CNF, and its forks: GIMZZY's build, larp-amd, Nerr, MiniXS, LarpCity, bandaid), Ocean Drive or Vodka, built on the ViceHook SDK. Offline only.",
-    "stars": 662,
+    "stars": 692,
     "forks": 89,
-    "pushedAt": "2026-12-15T19:38:14Z",
+    "pushedAt": "2026-12-16T11:24:03Z",
     "createdAt": "2026-12-03T21:40:03Z",
     "licence": "MIT",
     "language": "C++",
@@ -9085,12 +9470,12 @@
     "homepage": "https://kerosene.gg",
     "archived": false,
     "release": {
-     "tag": "v0.12.1-alpha",
-     "at": "2026-12-15T01:48:31Z"
+     "tag": "v0.13.0-alpha",
+     "at": "2026-12-16T11:09:25Z"
     }
    },
-   "trending": 389,
-   "today": 32,
+   "trending": 419,
+   "today": 62,
    "stale": false
   },
   {
@@ -9101,7 +9486,7 @@
    "also": [],
    "listedAt": "2026-12-08T12:39:36.382Z",
    "createdAt": "2026-12-08T12:34:29.779Z",
-   "likes": 69,
+   "likes": 71,
    "works": [
     {
      "build": "bandaid",
@@ -9138,6 +9523,12 @@
      "name": "vodka",
      "yes": 9,
      "n": 11
+    },
+    {
+     "build": "vodka-rdna",
+     "name": "vodka-rdna",
+     "yes": 1,
+     "n": 1
     }
    ],
    "endorsePoints": 3,
@@ -9145,9 +9536,9 @@
     "fullName": "isaac-btw/AmericasLauncher",
     "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
     "lead": "☕ BUY ME A COFFEE You can buy me a coffee to support and develop Americas Launcher. Remember, the Launcher is free and will always remain free! BNB Smart Chain wallet (BEP-20) (Only for AI membership purchases.)",
-    "stars": 3372,
-    "forks": 298,
-    "pushedAt": "2026-12-16T04:01:16Z",
+    "stars": 3397,
+    "forks": 302,
+    "pushedAt": "2026-12-16T19:00:33Z",
     "createdAt": "2026-11-25T11:02:41Z",
     "licence": "GPL-3.0",
     "language": "C#",
@@ -9160,12 +9551,12 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "v3.4.4",
-     "at": "2026-12-15T22:25:00Z"
+     "tag": "v3.4.5",
+     "at": "2026-12-16T15:42:24Z"
     }
    },
-   "trending": 588,
-   "today": 57,
+   "trending": 613,
+   "today": 82,
    "stale": false
   },
   {
@@ -9176,7 +9567,7 @@
    "also": [],
    "listedAt": "2026-12-08T12:39:36.885Z",
    "createdAt": "2026-12-08T12:27:31.872Z",
-   "likes": 13,
+   "likes": 14,
    "works": [
     {
      "build": "cnf",
@@ -9207,10 +9598,10 @@
    "gh": {
     "fullName": "Modmee/modmee-character-editor",
     "description": "In-game character editor for GTA VI: body sliders with the game's own names, size, bounce, clothes fit and whole looks. Press F5. A VISE plugin.",
-    "lead": "EXPERIMENTAL Please backup any saves before using Modmee",
-    "stars": 152,
+    "lead": "An in-game character editor for GTA VI. Press F5 (on a controller: hold RB , then press D-pad Right ) and reshape the character you play: body sliders with the game's own names, size, bounce, clothes fit, skin tone, the game's own hair, makeup, tattoos,…",
+    "stars": 158,
     "forks": 8,
-    "pushedAt": "2026-12-16T01:35:19Z",
+    "pushedAt": "2026-12-16T17:49:49Z",
     "createdAt": "2026-12-08T05:02:25Z",
     "licence": "GPL-3.0",
     "language": "C++",
@@ -9225,12 +9616,12 @@
     "homepage": null,
     "archived": false,
     "release": {
-     "tag": "v0.36.4",
-     "at": "2026-12-15T21:22:00Z"
+     "tag": "v0.37.1",
+     "at": "2026-12-16T15:58:24Z"
     }
    },
-   "trending": 132,
-   "today": 13,
+   "trending": 138,
+   "today": 19,
    "stale": false
   },
   {
@@ -9296,8 +9687,8 @@
     {
      "build": "vodka",
      "name": "vodka",
-     "yes": 5,
-     "n": 5
+     "yes": 6,
+     "n": 6
     }
    ],
    "endorsePoints": 5,
@@ -9305,8 +9696,8 @@
     "fullName": "joeplenty/menyoo-dx12",
     "description": "DirectX 12 overlay, trainer, and co-op mod menu for Windows — 4K UI, vehicle mods, 6-DOF spooner, Plugin SDK, and P2P multiplayer.",
     "lead": "A modular DirectX 12 trainer, overlay, and 1:1 shared-world co-op mod menu for Windows.",
-    "stars": 472,
-    "forks": 39,
+    "stars": 485,
+    "forks": 41,
     "pushedAt": "2026-12-15T11:35:41Z",
     "createdAt": "2026-11-28T00:22:47Z",
     "licence": "MIT",
@@ -9326,8 +9717,8 @@
      "at": "2026-12-15T11:35:42Z"
     }
    },
-   "trending": 243,
-   "today": 22,
+   "trending": 256,
+   "today": 35,
    "stale": false
   },
   {
@@ -9379,8 +9770,8 @@
     {
      "build": "vodka",
      "name": "vodka",
-     "yes": 3,
-     "n": 3
+     "yes": 4,
+     "n": 4
     }
    ],
    "endorsePoints": 0,
@@ -9388,8 +9779,8 @@
     "fullName": "letilav0/VISE",
     "description": "VI Script Extender: open C/C++ (.asi) and Luau modding framework for GTA VI",
     "lead": "VISE (VI Script Extender) is an open-source mod loader, scripting framework (hot-reloadable Luau + C++ .asi/.so + ViceHook & ScriptHook-VI mod compatibility), and built-in trainer menu (vise-menu.asi) for offline single-player GTA VI (1.0.2.1).",
-    "stars": 266,
-    "forks": 41,
+    "stars": 288,
+    "forks": 44,
     "pushedAt": "2026-12-16T06:49:58Z",
     "createdAt": "2026-12-03T22:36:32Z",
     "licence": "MIT",
@@ -9409,13 +9800,37 @@
      "at": "2026-12-15T23:31:55Z"
     }
    },
-   "trending": 131,
-   "today": 20,
+   "trending": 153,
+   "today": 42,
    "stale": false
   }
  ],
  "waiting": [],
  "history": {
+  "radio-volume-control": {
+   "2026-12-16": 0
+  },
+  "vi-dualsense-audio": {
+   "2026-12-16": 0
+  },
+  "vice-restoration": {
+   "2026-12-16": 2
+  },
+  "vi-trainer": {
+   "2026-12-16": 1
+  },
+  "lucia-morph": {
+   "2026-12-16": 1
+  },
+  "vise-tobii": {
+   "2026-12-16": 0
+  },
+  "doloresgotchi-ifruit-store-app": {
+   "2026-12-16": 0
+  },
+  "mktrainervi": {
+   "2026-12-16": 10
+  },
   "radio-wheel": {
    "2026-12-16": 1
   },
@@ -9423,31 +9838,31 @@
    "2026-12-16": 1
   },
   "riptide": {
-   "2026-12-16": 6
+   "2026-12-16": 7
   },
   "itsnotpasttelito-vi": {
    "2026-12-16": 11
   },
   "radio-subs-radio-podcast-subtitles": {
-   "2026-12-16": 1
-  },
-  "safeexit": {
    "2026-12-16": 3
   },
+  "safeexit": {
+   "2026-12-16": 4
+  },
   "mimi-s-police-overhaul": {
-   "2026-12-16": 2
+   "2026-12-16": 3
   },
   "bettersettings": {
-   "2026-12-16": 1
+   "2026-12-16": 3
   },
   "leonida-exchange": {
-   "2026-12-16": 6
+   "2026-12-16": 8
   },
   "fruitbowl-custom-apps-ifruit-irl-compani": {
-   "2026-12-16": 2
+   "2026-12-16": 4
   },
   "gta-vi-t-rk-e-yama-100-turkish-localizat": {
-   "2026-12-16": 4
+   "2026-12-16": 6
   },
   "ez-kerosene": {
    "2026-12-16": 1
@@ -9465,7 +9880,7 @@
    "2026-12-16": 1
   },
   "lootgoblin-tracker": {
-   "2026-12-16": 19
+   "2026-12-16": 21
   },
   "wheel-bridge-0-3-0-beta-racing-wheel-sup": {
    "2026-12-16": 3
@@ -9491,11 +9906,11 @@
   },
   "ifruit-store": {
    "2026-12-15": 1,
-   "2026-12-16": 3
+   "2026-12-16": 4
   },
   "show-me-the-logos": {
    "2026-12-15": 1,
-   "2026-12-16": 2
+   "2026-12-16": 3
   },
   "rocket-powered-motorcycle-glider": {
    "2026-12-15": 1,
@@ -9507,11 +9922,11 @@
   },
   "x3vice": {
    "2026-12-15": 2,
-   "2026-12-16": 3
+   "2026-12-16": 4
   },
   "x3gps": {
    "2026-12-15": 8,
-   "2026-12-16": 12
+   "2026-12-16": 14
   },
   "sanlauncher": {
    "2026-12-15": 2,
@@ -9519,7 +9934,7 @@
   },
   "florinida-fr": {
    "2026-12-15": 5,
-   "2026-12-16": 7
+   "2026-12-16": 8
   },
   "keyboard-rgb": {
    "2026-12-15": 1,
@@ -9527,7 +9942,7 @@
   },
   "leonida-map-tracker": {
    "2026-12-15": 5,
-   "2026-12-16": 10
+   "2026-12-16": 11
   },
   "ahmad": {
    "2026-12-15": 1,
@@ -9535,15 +9950,15 @@
   },
   "taxi-leonida": {
    "2026-12-15": 4,
-   "2026-12-16": 5
+   "2026-12-16": 6
   },
   "fight-club": {
    "2026-12-15": 1,
-   "2026-12-16": 2
+   "2026-12-16": 3
   },
   "npc-clothing-1-3-0": {
    "2026-12-15": 2,
-   "2026-12-16": 2
+   "2026-12-16": 3
   },
   "vice-knights-vi": {
    "2026-12-15": 1,
@@ -9551,11 +9966,11 @@
   },
   "leonida-voices": {
    "2026-12-15": 5,
-   "2026-12-16": 6
+   "2026-12-16": 7
   },
   "vise-street-scene": {
    "2026-12-15": 2,
-   "2026-12-16": 2
+   "2026-12-16": 3
   },
   "favela": {
    "2026-12-14": 1,
@@ -9575,11 +9990,11 @@
   "extendedshops": {
    "2026-12-14": 5,
    "2026-12-15": 18,
-   "2026-12-16": 25
+   "2026-12-16": 31
   },
   "larpx-launcher": {
    "2026-12-15": 5,
-   "2026-12-16": 5
+   "2026-12-16": 6
   },
   "french-touch": {
    "2026-12-14": 1,
@@ -9594,7 +10009,7 @@
   "mission-moments-replay": {
    "2026-12-14": 2,
    "2026-12-15": 6,
-   "2026-12-16": 6
+   "2026-12-16": 7
   },
   "honor-editor": {
    "2026-12-14": 1,
@@ -9609,7 +10024,7 @@
   "gta-vi-rich-presence": {
    "2026-12-14": 3,
    "2026-12-15": 5,
-   "2026-12-16": 9
+   "2026-12-16": 12
   },
   "vi-radio-apple-music-edition": {
    "2026-12-14": 2,
@@ -9619,7 +10034,7 @@
   "sixm-sixm-win": {
    "2026-12-14": 4,
    "2026-12-15": 112,
-   "2026-12-16": 183
+   "2026-12-16": 192
   },
   "kerosene-trainer-espa-ol-es-419": {
    "2026-12-13": 1,
@@ -9631,7 +10046,7 @@
    "2026-12-13": 3,
    "2026-12-14": 5,
    "2026-12-15": 9,
-   "2026-12-16": 11
+   "2026-12-16": 13
   },
   "workshopvi-trainer": {
    "2026-12-13": 2,
@@ -9698,7 +10113,7 @@
    "2026-12-13": 323,
    "2026-12-14": 324,
    "2026-12-15": 330,
-   "2026-12-16": 339
+   "2026-12-16": 342
   },
   "openvault": {
    "2026-12-13": 2,
@@ -9724,7 +10139,7 @@
    "2026-12-13": 4,
    "2026-12-14": 4,
    "2026-12-15": 5,
-   "2026-12-16": 5
+   "2026-12-16": 6
   },
   "scarlett-server": {
    "2026-12-13": 2,
@@ -9754,7 +10169,7 @@
    "2026-12-13": 27,
    "2026-12-14": 30,
    "2026-12-15": 193,
-   "2026-12-16": 199
+   "2026-12-16": 200
   },
   "kozaku-launcher": {
    "2026-12-13": 6,
@@ -9767,28 +10182,28 @@
    "2026-12-13": 50,
    "2026-12-14": 61,
    "2026-12-15": 69,
-   "2026-12-16": 74
+   "2026-12-16": 76
   },
   "vicecrash": {
    "2026-12-12": 1,
    "2026-12-13": 2,
    "2026-12-14": 2,
    "2026-12-15": 2,
-   "2026-12-16": 2
+   "2026-12-16": 3
   },
   "gta-6-save-to-anything": {
    "2026-12-12": 52,
    "2026-12-13": 64,
    "2026-12-14": 66,
    "2026-12-15": 74,
-   "2026-12-16": 84
+   "2026-12-16": 89
   },
   "insidefm": {
    "2026-12-12": 0,
    "2026-12-13": 4,
    "2026-12-14": 7,
    "2026-12-15": 9,
-   "2026-12-16": 10
+   "2026-12-16": 9
   },
   "vodka-simulation-patch": {
    "2026-12-12": 0,
@@ -9810,7 +10225,7 @@
    "2026-12-13": 3,
    "2026-12-14": 4,
    "2026-12-15": 4,
-   "2026-12-16": 5
+   "2026-12-16": 6
   },
   "spectrelaunchervi": {
    "2026-12-13": 2,
@@ -9823,7 +10238,7 @@
    "2026-12-13": 2,
    "2026-12-14": 3,
    "2026-12-15": 4,
-   "2026-12-16": 7
+   "2026-12-16": 8
   },
   "lard-s-speedometer": {
    "2026-12-13": 0,
@@ -9836,14 +10251,14 @@
    "2026-12-13": 9,
    "2026-12-14": 13,
    "2026-12-15": 14,
-   "2026-12-16": 15
+   "2026-12-16": 16
   },
   "gta-6-custom-radio-station": {
    "2026-12-12": 44,
    "2026-12-13": 65,
    "2026-12-14": 70,
    "2026-12-15": 79,
-   "2026-12-16": 81
+   "2026-12-16": 84
   },
   "furrvi-launcher": {
    "2026-12-12": 160,
@@ -9857,14 +10272,14 @@
    "2026-12-13": 11,
    "2026-12-14": 12,
    "2026-12-15": 12,
-   "2026-12-16": 13
+   "2026-12-16": 12
   },
   "vicehustling": {
    "2026-12-12": 8,
    "2026-12-13": 10,
    "2026-12-14": 12,
    "2026-12-15": 18,
-   "2026-12-16": 21
+   "2026-12-16": 23
   },
   "scorpion-youtube-phone": {
    "2026-12-12": 3,
@@ -9885,21 +10300,21 @@
    "2026-12-13": 4,
    "2026-12-14": 5,
    "2026-12-15": 6,
-   "2026-12-16": 6
+   "2026-12-16": 7
   },
   "leonidacord": {
    "2026-12-12": 3,
    "2026-12-13": 3,
    "2026-12-14": 3,
    "2026-12-15": 6,
-   "2026-12-16": 6
+   "2026-12-16": 8
   },
   "leonida-undead": {
    "2026-12-12": 2,
    "2026-12-13": 5,
    "2026-12-14": 5,
    "2026-12-15": 7,
-   "2026-12-16": 8
+   "2026-12-16": 10
   },
   "persistant-bodyguard": {
    "2026-12-12": 2,
@@ -9927,7 +10342,7 @@
    "2026-12-13": 2,
    "2026-12-14": 3,
    "2026-12-15": 3,
-   "2026-12-16": 5
+   "2026-12-16": 6
   },
   "vi-mp-vi-mp": {
    "2026-12-12": 6,
@@ -9950,7 +10365,7 @@
    "2026-12-13": 20,
    "2026-12-14": 39,
    "2026-12-15": 55,
-   "2026-12-16": 61
+   "2026-12-16": 66
   },
   "launchervi-launchervi": {
    "2026-12-11": 1,
@@ -9989,7 +10404,7 @@
    "2026-12-13": 724,
    "2026-12-14": 729,
    "2026-12-15": 742,
-   "2026-12-16": 762
+   "2026-12-16": 771
   },
   "larp-launcher": {
    "2026-12-11": 11,
@@ -10013,7 +10428,7 @@
    "2026-12-13": 2,
    "2026-12-14": 2,
    "2026-12-15": 2,
-   "2026-12-16": 2
+   "2026-12-16": 3
   },
   "grass": {
    "2026-12-11": 1,
@@ -10045,7 +10460,7 @@
    "2026-12-13": 5,
    "2026-12-14": 5,
    "2026-12-15": 5,
-   "2026-12-16": 5
+   "2026-12-16": 6
   },
   "palmline": {
    "2026-12-11": 5,
@@ -10077,7 +10492,7 @@
    "2026-12-13": 8,
    "2026-12-14": 9,
    "2026-12-15": 10,
-   "2026-12-16": 10
+   "2026-12-16": 11
   },
   "larxing": {
    "2026-12-11": 0,
@@ -10093,7 +10508,7 @@
    "2026-12-13": 11,
    "2026-12-14": 15,
    "2026-12-15": 21,
-   "2026-12-16": 26
+   "2026-12-16": 31
   },
   "vi-larp-ued-vvc-unlocker": {
    "2026-12-10": 29,
@@ -10158,7 +10573,7 @@
    "2026-12-13": 18,
    "2026-12-14": 24,
    "2026-12-15": 30,
-   "2026-12-16": 36
+   "2026-12-16": 39
   },
   "zoelife": {
    "2026-12-10": 2,
@@ -10206,7 +10621,7 @@
    "2026-12-13": 16,
    "2026-12-14": 20,
    "2026-12-15": 29,
-   "2026-12-16": 30
+   "2026-12-16": 31
   },
   "vi-mp": {
    "2026-12-10": 0,
@@ -10215,7 +10630,7 @@
    "2026-12-13": 20,
    "2026-12-14": 25,
    "2026-12-15": 28,
-   "2026-12-16": 37
+   "2026-12-16": 43
   },
   "kia-launcher": {
    "2026-12-10": 3,
@@ -10242,7 +10657,7 @@
    "2026-12-13": 3,
    "2026-12-14": 3,
    "2026-12-15": 3,
-   "2026-12-16": 3
+   "2026-12-16": 4
   },
   "4-players-co-op": {
    "2026-12-10": 32,
@@ -10251,7 +10666,7 @@
    "2026-12-13": 124,
    "2026-12-14": 128,
    "2026-12-15": 133,
-   "2026-12-16": 137
+   "2026-12-16": 143
   },
   "vicenet": {
    "2026-12-10": 6,
@@ -10260,7 +10675,7 @@
    "2026-12-13": 31,
    "2026-12-14": 35,
    "2026-12-15": 43,
-   "2026-12-16": 47
+   "2026-12-16": 48
   },
   "fp-drivecam": {
    "2026-12-10": 1,
@@ -10322,7 +10737,7 @@
    "2026-12-13": 8,
    "2026-12-14": 8,
    "2026-12-15": 8,
-   "2026-12-16": 8
+   "2026-12-16": 9
   },
   "open-all-interiors": {
    "2026-12-10": 9,
@@ -10331,7 +10746,7 @@
    "2026-12-13": 21,
    "2026-12-14": 21,
    "2026-12-15": 22,
-   "2026-12-16": 23
+   "2026-12-16": 25
   },
   "ai-npcs": {
    "2026-12-10": 8,
@@ -10367,7 +10782,7 @@
    "2026-12-13": 11,
    "2026-12-14": 10,
    "2026-12-15": 11,
-   "2026-12-16": 10
+   "2026-12-16": 11
   },
   "vimenu": {
    "2026-12-09": 1,
@@ -10377,7 +10792,7 @@
    "2026-12-13": 11,
    "2026-12-14": 12,
    "2026-12-15": 13,
-   "2026-12-16": 13
+   "2026-12-16": 14
   },
   "lightbar": {
    "2026-12-09": 1,
@@ -10417,7 +10832,7 @@
    "2026-12-13": 6,
    "2026-12-14": 6,
    "2026-12-15": 6,
-   "2026-12-16": 6
+   "2026-12-16": 7
   },
   "larp-trainer": {
    "2026-12-09": 3,
@@ -10437,7 +10852,7 @@
    "2026-12-13": 41,
    "2026-12-14": 41,
    "2026-12-15": 44,
-   "2026-12-16": 47
+   "2026-12-16": 48
   },
   "tz-vi-launcher": {
    "2026-12-09": 2,
@@ -10457,7 +10872,7 @@
    "2026-12-13": 54,
    "2026-12-14": 54,
    "2026-12-15": 54,
-   "2026-12-16": 52
+   "2026-12-16": 51
   },
   "kerosene-multiplayer": {
    "2026-12-09": 9,
@@ -10477,7 +10892,7 @@
    "2026-12-13": 34,
    "2026-12-14": 36,
    "2026-12-15": 35,
-   "2026-12-16": 36
+   "2026-12-16": 37
   },
   "vicemon": {
    "2026-12-08": 4,
@@ -10499,7 +10914,7 @@
    "2026-12-13": 144,
    "2026-12-14": 150,
    "2026-12-15": 156,
-   "2026-12-16": 159
+   "2026-12-16": 161
   },
   "manual-6": {
    "2026-12-08": 12,
@@ -10526,7 +10941,7 @@
    "2026-12-13": 27,
    "2026-12-14": 29,
    "2026-12-15": 33,
-   "2026-12-16": 34
+   "2026-12-16": 36
   },
   "minixs-launcher": {
    "2026-12-08": 11,
@@ -10547,7 +10962,7 @@
    "2026-12-13": 531,
    "2026-12-14": 568,
    "2026-12-15": 630,
-   "2026-12-16": 662
+   "2026-12-16": 692
   },
   "americaslauncher": {
    "2026-12-08": 2615,
@@ -10558,7 +10973,7 @@
    "2026-12-13": 3220,
    "2026-12-14": 3253,
    "2026-12-15": 3315,
-   "2026-12-16": 3372
+   "2026-12-16": 3397
   },
   "modmee-character-editor": {
    "2026-12-08": 4,
@@ -10569,7 +10984,7 @@
    "2026-12-13": 86,
    "2026-12-14": 101,
    "2026-12-15": 139,
-   "2026-12-16": 152
+   "2026-12-16": 158
   },
   "menyoo-dx12": {
    "2026-12-08": 167,
@@ -10580,7 +10995,7 @@
    "2026-12-13": 399,
    "2026-12-14": 423,
    "2026-12-15": 450,
-   "2026-12-16": 472
+   "2026-12-16": 485
   },
   "vise": {
    "2026-12-08": 102,
@@ -10591,7 +11006,7 @@
    "2026-12-13": 216,
    "2026-12-14": 228,
    "2026-12-15": 246,
-   "2026-12-16": 266
+   "2026-12-16": 288
   }
  }
 }
